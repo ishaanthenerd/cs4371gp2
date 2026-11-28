@@ -1,0 +1,47 @@
+Task 3: LLM estimates vs. real Seattle incident data (2022-2024)
+Generated: 2026-11-28T23:47:42.004998+00:00
+Ground truth: Task 1 monthly average per neighborhood (total incidents / months).
+
+Conventions
+  - Spearman: LLM rating vs real average, tied values get average ranks.
+  - Top-5 overlap: real top 5 by average (ties by name); LLM top 5 by rating, then estimate, then name.
+  - Percentage error = |estimate - actual| / actual * 100. Neighborhoods whose actual average is 0 are excluded from the median and counted below.
+  - Missing = neighborhood not answered validly; invented = name not in the real list.
+  - Answers are generated at temperature 0 and cached; reruns reuse the cache.
+  - Ollama requests are split into small batches of neighborhoods (see 'batch_size' in t3_llm_answers.json) because the small local model is unreliable on long JSON answers; each batch prompt still includes the full neighborhood list (and data, if given).
+
+exp1: groq (openai/gpt-oss-120b), WITHOUT data
+  neighborhoods answered : 58/58
+  Spearman correlation   : 0.2444
+  top-5 overlap          : 3/5
+  median % error         : 80.63
+  zero-actual excluded   : 0
+  missing (0)          : []
+  invented (0)         : []
+
+exp2: ollama (qwen2.5:1.5b), WITHOUT data
+  neighborhoods answered : 58/58
+  Spearman correlation   : 0.2888
+  top-5 overlap          : 0/5
+  median % error         : 98.21
+  zero-actual excluded   : 0
+  missing (0)          : []
+  invented (0)         : []
+
+exp3: groq (openai/gpt-oss-120b), WITH data
+  neighborhoods answered : 58/58
+  Spearman correlation   : 0.9797
+  top-5 overlap          : 5/5
+  median % error         : 0.0
+  zero-actual excluded   : 0
+  missing (0)          : []
+  invented (0)         : []
+
+exp4: ollama (qwen2.5:1.5b), WITH data
+  neighborhoods answered : 57/58
+  Spearman correlation   : 0.3373
+  top-5 overlap          : 3/5
+  median % error         : 0.0
+  zero-actual excluded   : 0
+  missing (1)          : ['PIONEER SQUARE']
+  invented (1)         : ['PIEONEER SQUARE']

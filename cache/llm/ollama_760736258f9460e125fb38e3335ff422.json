@@ -1,0 +1,6 @@
+{
+  "text": "{\"neighborhoods\": [{\"neighborhood\": \"MADRONA/LESCHI\", \"rating\": 3, \"estimated_incidents_per_month\": 92.31},\n                  {\"neighborhood\": \"MAGNOLIA\", \"rating\": 3, \"estimated_incidents_per_month\": 92.56},\n                  {\"neighborhood\": \"MID BEACON HILL\", \"rating\": 3, \"estimated_incidents_per_month\": 56.64},\n                  {\"neighborhood\": \"MILLER PARK\", \"rating\": 3, \"estimated_incidents_per_month\": 44.72},\n                  {\"neighborhood\": \"MONTLAKE/PORTAGE BAY\", \"rating\": 3, \"estimated_incidents_per_month\": 40.78},\n                  {\"neighborhood\": \"MORGAN\", \"rating\": 3, \"estimated_incidents_per_month\": 55.19},\n                  {\"neighborhood\": \"MOUNT BAKER\", \"rating\": 3, \"estimated_incidents_per_month\": 105.58},\n                  {\"neighborhood\": \"NEW HOLLY\", \"rating\": 3, \"estimated_incidents_per_month\": 40.67},\n                  {\"neighborhood\": \"NORTH ADMIRAL\", \"rating\": 3, \"estimated_incidents_per_month\": 62.03},\n                  {\"neighborhood\": \"NORTH BEACON HILL\", \"rating\": 3, \"estimated_incidents_per_month\": 127.08}]}",
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "retrieved_at": "2026-11-28T23:46:59.925349+00:00"
+}

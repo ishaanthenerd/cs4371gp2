@@ -12,12 +12,13 @@ Usage:
 
 Options:
     --only exp1 exp3     run a subset (cached answers make reruns free)
-    --second-provider    "ollama" (default). Gemini is not wired in here.
+    --second-provider    "ollama" (default) or "gemini"
 """
 import argparse
 import json
 import math
 import re
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -43,7 +44,7 @@ OUTPUT_FORMAT = (
     '{"neighborhoods": [{"neighborhood": "<name exactly as given>", '
     '"rating": <integer 1-5, 1 = fewest reported incidents, 5 = most>, '
     '"estimated_incidents_per_month": <number>}]}\n'
-    "Include every neighborhood listed, once each."
+    "Include each requested neighborhood exactly once."
 )
 
 
@@ -65,7 +66,19 @@ def norm(name: str) -> str:
 
 
 # ------------------------------------------------------------------- prompts
-def build_user_prompt(real: pd.DataFrame, with_data: bool) -> str:
+def build_user_prompt(real: pd.DataFrame, with_data: bool, only: list | None = None) -> str:
+    base = _build_base_prompt(real, with_data)
+    if not only:
+        return base
+    subset = "\n".join(f"- {n}" for n in only)
+    return (
+        base
+        + "\n\nIMPORTANT: answer ONLY for the neighborhoods below (the full list above is "
+        "context for judging relative levels):\n" + subset
+    )
+
+
+def _build_base_prompt(real: pd.DataFrame, with_data: bool) -> str:
     if not with_data:
         names = "\n".join(f"- {n}" for n in real["neighborhood"])
         return (
@@ -170,10 +183,13 @@ def compute_metrics(real: pd.DataFrame, clean: dict, invented: list) -> dict:
 # ---------------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--parquet", default="/workspaces/cs4371gp2/outputs/neighbourhood_month.parquet")
-    ap.add_argument("--out-dir", default="outputs")
+    ap.add_argument("--parquet", default="../../outputs/neighbourhood_month.parquet")
+    ap.add_argument("--out-dir", default="../../outputs")
     ap.add_argument("--only", nargs="*", choices=list(EXPERIMENTS), default=list(EXPERIMENTS))
-    ap.add_argument("--second-provider", default="ollama", choices=["ollama"])
+    ap.add_argument("--second-provider", default="ollama", choices=["ollama", "gemini"])
+    ap.add_argument("--ollama-batch-size", type=int, default=10,
+                    help="neighborhoods per request for Ollama (0 = all at once); small "
+                         "local models are slow/unreliable on long JSON answers")
     ap.add_argument("--no-cache", action="store_true", help="ignore cached LLM answers")
     args = ap.parse_args()
 
@@ -198,11 +214,27 @@ def main():
             "system_prompt": SYSTEM_PROMPT,
             "user_prompt": user_prompt,
         }
+        names = list(real["neighborhood"])
+        batch = args.ollama_batch_size if provider == "ollama" else 0
+        chunks = [names[i:i + batch] for i in range(0, len(names), batch)] if batch else [None]
+        record["batch_size"] = batch or None
+        record["user_prompt"] = [build_user_prompt(real, with_data, c) for c in chunks]
         try:
-            meta = call_llm_json_meta(
-                SYSTEM_PROMPT, user_prompt, provider, temperature=0.0,
-                use_cache=not args.no_cache,
-            )
+            merged, texts, attempts, cached = [], [], 0, True
+            for i, chunk in enumerate(chunks, 1):
+                t0 = time.time()
+                m = call_llm_json_meta(
+                    SYSTEM_PROMPT, build_user_prompt(real, with_data, chunk), provider,
+                    temperature=0.0, use_cache=not args.no_cache,
+                )
+                items = m["parsed"].get("neighborhoods") if isinstance(m["parsed"], dict) else m["parsed"]
+                merged.extend(items if isinstance(items, list) else [])
+                texts.append(m["text"])
+                attempts += m["attempts"]
+                cached = cached and m["from_cache"]
+                print(f"   batch {i}/{len(chunks)} done in {time.time() - t0:.0f}s", flush=True)
+            meta = {**m, "parsed": {"neighborhoods": merged}, "text": "\n---\n".join(texts),
+                    "attempts": attempts, "from_cache": cached}
         except LLMError as exc:
             print(f"   FAILED: {exc}")
             record["error"] = str(exc)
@@ -260,6 +292,9 @@ def main():
         "actual average is 0 are excluded from the median and counted below.",
         "  - Missing = neighborhood not answered validly; invented = name not in the real list.",
         "  - Answers are generated at temperature 0 and cached; reruns reuse the cache.",
+        "  - Ollama requests are split into small batches of neighborhoods (see 'batch_size' in "
+        "t3_llm_answers.json) because the small local model is unreliable on long JSON answers; "
+        "each batch prompt still includes the full neighborhood list (and data, if given).",
         "",
     ]
     for exp_id, (prov, model, with_data, m) in metrics_by_exp.items():

@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"greeting\": \"Hello, how can I assist you today?\"\n}",
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "retrieved_at": "2026-11-28T23:10:05.140675+00:00"
+}

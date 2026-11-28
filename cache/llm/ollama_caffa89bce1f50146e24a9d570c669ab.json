@@ -1,0 +1,6 @@
+{
+  "text": "{\"neighborhoods\": [{\"neighborhood\": \"SANDPOINT\", \"rating\": 4, \"estimated_incidents_per_month\": 142.39},\n                  {\"neighborhood\": \"SLU/CASCADE\", \"rating\": 4, \"estimated_incidents_per_month\": 272.31},\n                  {\"neighborhood\": \"SODO\", \"rating\": 4, \"estimated_incidents_per_month\": 129.33},\n                  {\"neighborhood\": \"SOUTH BEACON HILL\", \"rating\": 4, \"estimated_incidents_per_month\": 20.89},\n                  {\"neighborhood\": \"SOUTH DELRIDGE\", \"rating\": 4, \"estimated_incidents_per_month\": 25.58},\n                  {\"neighborhood\": \"SOUTH PARK\", \"rating\": 4, \"estimated_incidents_per_month\": 39.92},\n                  {\"neighborhood\": \"UNIVERSITY\", \"rating\": 4, \"estimated_incidents_per_month\": 259.67},\n                  {\"neighborhood\": \"WALLINGFORD\", \"rating\": 4, \"estimated_incidents_per_month\": 106.58}]}",
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "retrieved_at": "2026-11-28T23:47:41.746461+00:00"
+}

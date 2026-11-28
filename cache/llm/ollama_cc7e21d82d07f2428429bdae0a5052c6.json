@@ -1,0 +1,6 @@
+{
+  "text": "{\"neighborhoods\": [{\"neighborhood\": \"CLAREMONT/RAINIER VISTA\", \"rating\": 4, \"estimated_incidents_per_month\": 40.36},\n                   {\"neighborhood\": \"COLUMBIA CITY\", \"rating\": 4, \"estimated_incidents_per_month\": 38.47},\n                   {\"neighborhood\": \"COMMERCIAL DUWAMISH\", \"rating\": 4, \"estimated_incidents_per_month\": 5.56},\n                   {\"neighborhood\": \"COMMERCIAL HARBOR ISLAND\", \"rating\": 4, \"estimated_incidents_per_month\": 3.33},\n                   {\"neighborhood\": \"DOWNTOWN COMMERCIAL\", \"rating\": 4, \"estimated_incidents_per_month\": 355.28},\n                   {\"neighborhood\": \"EASTLAKE - EAST\", \"rating\": 4, \"estimated_incidents_per_month\": 10.94},\n                   {\"neighborhood\": \"EASTLAKE - WEST\", \"rating\": 4, \"estimated_incidents_per_month\": 45.42},\n                   {\"neighborhood\": \"FAUNTLEROY SW\", \"rating\": 4, \"estimated_incidents_per_month\": 21.08},\n                   {\"neighborhood\": \"FIRST HILL\", \"rating\": 4, \"estimated_incidents_per_month\": 205.72},\n                   {\"neighborhood\": \"FREMONT\", \"rating\": 4, \"estimated_incidents_per_month\": 113.78}]}",
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "retrieved_at": "2026-11-28T23:46:03.629464+00:00"
+}

@@ -15,7 +15,7 @@ Environment variables:
     GROQ_API_KEY     required for provider="groq"
     GROQ_MODEL       default "openai/gpt-oss-120b"
     OLLAMA_URL       default "http://localhost:11434"
-    OLLAMA_MODEL     default "llama3.2:3b"
+    OLLAMA_MODEL     default "qwen2.5:1.5b"
     LLM_CACHE_DIR    default "cache/llm"
 """
 import hashlib
@@ -34,7 +34,7 @@ try:  # optional: load .env if python-dotenv is installed
 except ImportError:
     pass
 
-CACHE_DIR = Path(os.getenv("LLM_CACHE_DIR", "cache/llm"))
+CACHE_DIR = Path(os.getenv("LLM_CACHE_DIR", "../../cache/llm"))
 
 # Minimum seconds between calls to the same provider (assignment: >= 1 s;
 # Groq's free tier is ~30 requests/min, so 2.5 s keeps us safely under it).
@@ -65,7 +65,7 @@ def _config(provider: str, model: str | None) -> dict:
         base = os.getenv("OLLAMA_URL", "http://localhost:11434").rstrip("/")
         return {
             "url": f"{base}/v1/chat/completions",
-            "model": model or os.getenv("OLLAMA_MODEL", "llama3.2:3b"),
+            "model": model or os.getenv("OLLAMA_MODEL", "qwen2.5:1.5b"),
             "headers": {},
             "timeout": 600,  # first call loads the model into memory
             "token_param": {"max_tokens": 4000},

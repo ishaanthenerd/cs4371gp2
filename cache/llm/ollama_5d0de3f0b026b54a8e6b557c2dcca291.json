@@ -1,0 +1,6 @@
+{
+  "text": "{\"neighborhoods\": [{\"neighborhood\": \"GENESEE\", \"rating\": 4, \"estimated_incidents_per_month\": 22.08}, {\"neighborhood\": \"GEORGETOWN\", \"rating\": 4, \"estimated_incidents_per_month\": 92.75}, {\"neighborhood\": \"GREENWOOD\", \"rating\": 4, \"estimated_incidents_per_month\": 115.31}, {\"neighborhood\": \"HIGH POINT\", \"rating\": 4, \"estimated_incidents_per_month\": 48.58}, {\"neighborhood\": \"HIGHLAND PARK\", \"rating\": 4, \"estimated_incidents_per_month\": 64.42}, {\"neighborhood\": \"HILLMAN CITY\", \"rating\": 4, \"estimated_incidents_per_month\": 25.50}, {\"neighborhood\": \"JUDKINS PARK/NORTH BEACON HILL\", \"rating\": 4, \"estimated_incidents_per_month\": 76.06}, {\"neighborhood\": \"LAKECITY\", \"rating\": 4, \"estimated_incidents_per_month\": 152.92}, {\"neighborhood\": \"LAKEWOOD/SEWARD PARK\", \"rating\": 4, \"estimated_incidents_per_month\": 27.50}, {\"neighborhood\": \"MADISON PARK\", \"rating\": 4, \"estimated_incidents_per_month\": 20.78}]}",
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "retrieved_at": "2026-11-28T23:46:31.933492+00:00"
+}
