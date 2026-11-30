@@ -34,6 +34,8 @@ try:  # optional: load .env if python-dotenv is installed
 except ImportError:
     pass
 
+# Shared outputs folder: <this file>/../../outputs (e.g. src/llm/ -> <repo>/outputs)
+OUTPUTS_DIR = (Path(__file__).resolve().parent / "../../outputs").resolve()
 CACHE_DIR = Path(os.getenv("LLM_CACHE_DIR", "../../cache/llm"))
 
 # Minimum seconds between calls to the same provider (assignment: >= 1 s;
