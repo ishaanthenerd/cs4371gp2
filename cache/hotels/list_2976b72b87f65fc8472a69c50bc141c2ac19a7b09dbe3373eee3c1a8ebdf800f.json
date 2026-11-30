@@ -1,0 +1,1788 @@
+{
+    "endpoint": "list",
+    "parameters": {
+        "location_key": "g60878",
+        "limit": 100,
+        "offset": 0
+    },
+    "retrieved_at": "2026-11-27T05:43:07.646214+00:00",
+    "response": {
+        "error": null,
+        "result": {
+            "total_count": 298,
+            "limit": 100,
+            "offset": 0,
+            "list": [
+                {
+                    "name": "Mediterranean Inn",
+                    "key": "g60878-d258824",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d258824-Reviews-Mediterranean_Inn-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.3,
+                        "count": 3151
+                    },
+                    "geo": {
+                        "latitude": 47.623116,
+                        "longitude": -122.356865
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/21/cc/0d/mediterranean-inn.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Inn at the Market",
+                    "key": "g60878-d100507",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100507-Reviews-Inn_at_the_Market-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.8,
+                        "count": 3921
+                    },
+                    "geo": {
+                        "latitude": 47.609783,
+                        "longitude": -122.34153
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/7c/e0/96/inn-at-the-market.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "The Paramount Hotel",
+                    "key": "g60878-d112429",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d112429-Reviews-The_Paramount_Hotel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.6,
+                        "count": 2509
+                    },
+                    "geo": {
+                        "latitude": 47.613182,
+                        "longitude": -122.33348
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/cc/64/d1/caption.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Crowne Plaza Seattle-downtown By IHG",
+                    "key": "g60878-d100527",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100527-Reviews-Crowne_Plaza_Seattle_downtown_By_IHG-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.1,
+                        "count": 1908
+                    },
+                    "geo": {
+                        "latitude": 47.608208,
+                        "longitude": -122.332115
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/74/7a/0c/start-your-downtown-seattle.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Mayflower Park Hotel",
+                    "key": "g60878-d100542",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100542-Reviews-Mayflower_Park_Hotel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 3308
+                    },
+                    "geo": {
+                        "latitude": 47.612198,
+                        "longitude": -122.33805
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/dc/d1/93/mayflower-park-hotel.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "The Edgewater Hotel",
+                    "key": "g60878-d100567",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100567-Reviews-The_Edgewater_Hotel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.1,
+                        "count": 6820
+                    },
+                    "geo": {
+                        "latitude": 47.61237,
+                        "longitude": -122.352516
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/6e/1e/b9/the-edgewater-a-noble.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Hotel Max",
+                    "key": "g60878-d100587",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100587-Reviews-Hotel_Max-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 3247
+                    },
+                    "geo": {
+                        "latitude": 47.61429,
+                        "longitude": -122.33672
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/27/ea/6b/a5/hotel-max.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Embassy Suites by Hilton Seattle Downtown Pioneer Square",
+                    "key": "g60878-d13142954",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d13142954-Reviews-Embassy_Suites_by_Hilton_Seattle_Downtown_Pioneer_Square-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.7,
+                        "count": 2193
+                    },
+                    "geo": {
+                        "latitude": 47.59808,
+                        "longitude": -122.33093
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/13/bd/78/6b/embassy-suites-by-hilton.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Silver Cloud Hotel - Seattle Stadium",
+                    "key": "g60878-d582371",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d582371-Reviews-Silver_Cloud_Hotel_Seattle_Stadium-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 2271
+                    },
+                    "geo": {
+                        "latitude": 47.592674,
+                        "longitude": -122.33404
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/55/44/0d/hotel-exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Silver Cloud Hotel - Seattle Lake Union",
+                    "key": "g60878-d123022",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d123022-Reviews-Silver_Cloud_Hotel_Seattle_Lake_Union-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.6,
+                        "count": 2173
+                    },
+                    "geo": {
+                        "latitude": 47.629826,
+                        "longitude": -122.32897
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/60/34/41/hotel-exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Silver Cloud Hotel - Seattle Broadway",
+                    "key": "g60878-d281658",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d281658-Reviews-Silver_Cloud_Hotel_Seattle_Broadway-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.6,
+                        "count": 1585
+                    },
+                    "geo": {
+                        "latitude": 47.61157,
+                        "longitude": -122.32065
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/5f/80/b0/hotel-exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Belltown Inn",
+                    "key": "g60878-d1101223",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d1101223-Reviews-Belltown_Inn-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 2883
+                    },
+                    "geo": {
+                        "latitude": 47.614693,
+                        "longitude": -122.34509
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/06/09/ca/43/belltown-inn.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Staypineapple, The Maxwell Hotel, Seattle Center",
+                    "key": "g60878-d1723585",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d1723585-Reviews-Staypineapple_The_Maxwell_Hotel_Seattle_Center-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.6,
+                        "count": 4740
+                    },
+                    "geo": {
+                        "latitude": 47.62557,
+                        "longitude": -122.350815
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/85/8b/da/the-maxwell-hotel-a-staypineap.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Hampton Inn & Suites Seattle-Downtown",
+                    "key": "g60878-d123036",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d123036-Reviews-Hampton_Inn_Suites_Seattle_Downtown-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.3,
+                        "count": 2505
+                    },
+                    "geo": {
+                        "latitude": 47.6261,
+                        "longitude": -122.34691
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/c9/df/11/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Executive Hotel Pacific Downtown Seattle",
+                    "key": "g60878-d100547",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100547-Reviews-Executive_Hotel_Pacific_Downtown_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.9,
+                        "count": 1221
+                    },
+                    "geo": {
+                        "latitude": 47.607094,
+                        "longitude": -122.333405
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/16/4c/5e/executive-hotel-pacific.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Coast Seattle Downtown Hotel By APA",
+                    "key": "g60878-d100560",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100560-Reviews-Coast_Seattle_Downtown_Hotel_By_APA-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.6,
+                        "count": 59
+                    },
+                    "geo": {
+                        "latitude": 47.609406,
+                        "longitude": -122.33327
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/b8/ca/02/coast-seattle-king-room.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Holiday Inn Express & Suites Seattle Downtown - Lake Union by IHG",
+                    "key": "g60878-d223219",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d223219-Reviews-Holiday_Inn_Express_Suites_Seattle_Downtown_Lake_Union_by_IHG-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.7,
+                        "count": 758
+                    },
+                    "geo": {
+                        "latitude": 47.62026,
+                        "longitude": -122.342735
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/83/40/da/hotel-exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Renaissance Seattle Hotel",
+                    "key": "g60878-d100554",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100554-Reviews-Renaissance_Seattle_Hotel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.9,
+                        "count": 2452
+                    },
+                    "geo": {
+                        "latitude": 47.606636,
+                        "longitude": -122.33075
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/fb/bd/f7/lobby.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Hyatt Regency Seattle",
+                    "key": "g60878-d15337161",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d15337161-Reviews-Hyatt_Regency_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 3029
+                    },
+                    "geo": {
+                        "latitude": 47.614403,
+                        "longitude": -122.334015
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/b0/3d/f9/king-suite-with-a-view.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Hotel Sorrento",
+                    "key": "g60878-d100569",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100569-Reviews-Hotel_Sorrento-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.4,
+                        "count": 1974
+                    },
+                    "geo": {
+                        "latitude": 47.608994,
+                        "longitude": -122.32684
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/07/de/2f/dd/hotel-sorrento-seattle.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Warwick Seattle",
+                    "key": "g60878-d100505",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100505-Reviews-Warwick_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4,
+                        "count": 2353
+                    },
+                    "geo": {
+                        "latitude": 47.614014,
+                        "longitude": -122.340836
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/60/b7/b2/caption.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Sheraton Grand Seattle",
+                    "key": "g60878-d100562",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100562-Reviews-Sheraton_Grand_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 7102
+                    },
+                    "geo": {
+                        "latitude": 47.61039,
+                        "longitude": -122.33344
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/fe/f9/28/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Best Western Plus Pioneer Square Hotel Downtown",
+                    "key": "g60878-d72572",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d72572-Reviews-Best_Western_Plus_Pioneer_Square_Hotel_Downtown-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.3,
+                        "count": 2102
+                    },
+                    "geo": {
+                        "latitude": 47.601555,
+                        "longitude": -122.33527
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/1b/87/69/breakfast-area.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Fairmont Olympic Hotel - Seattle",
+                    "key": "g60878-d281828",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d281828-Reviews-Fairmont_Olympic_Hotel_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.4,
+                        "count": 4442
+                    },
+                    "geo": {
+                        "latitude": 47.608013,
+                        "longitude": -122.33387
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/24/30/21/c7/hotel-lobby-and-olympic.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Hotel \u00c4ndra Seattle MGallery Hotel Collection",
+                    "key": "g60878-d100565",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100565-Reviews-Hotel_Andra_Seattle_MGallery_Hotel_Collection-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 2514
+                    },
+                    "geo": {
+                        "latitude": 47.613396,
+                        "longitude": -122.34012
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/6b/81/be/hotel-andra-within-walking.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "The Westin Seattle",
+                    "key": "g60878-d100570",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100570-Reviews-The_Westin_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.1,
+                        "count": 4368
+                    },
+                    "geo": {
+                        "latitude": 47.613194,
+                        "longitude": -122.33774
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/fb/be/20/grand-view-king-guest.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "citizenM Seattle South Lake",
+                    "key": "g60878-d15236226",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d15236226-Reviews-CitizenM_Seattle_South_Lake-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 668
+                    },
+                    "geo": {
+                        "latitude": 47.61997,
+                        "longitude": -122.338875
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/0c/b2/1c/lobby.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Arctic Club Hotel",
+                    "key": "g60878-d677260",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d677260-Reviews-Arctic_Club_Hotel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 2951
+                    },
+                    "geo": {
+                        "latitude": 47.60373,
+                        "longitude": -122.33182
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/8f/97/16/caption.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Hampton Inn & Suites by Hilton Seattle/Northgate",
+                    "key": "g60878-d10627376",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d10627376-Reviews-Hampton_Inn_Suites_by_Hilton_Seattle_Northgate-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.3,
+                        "count": 553
+                    },
+                    "geo": {
+                        "latitude": 47.699257,
+                        "longitude": -122.32814
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/45/8a/da/caption.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Seattle Marriott Waterfront",
+                    "key": "g60878-d268228",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d268228-Reviews-Seattle_Marriott_Waterfront-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4,
+                        "count": 2376
+                    },
+                    "geo": {
+                        "latitude": 47.61087,
+                        "longitude": -122.3473
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/03/ac/4f/marriott-waterfront-seattle.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Grand Hyatt Seattle",
+                    "key": "g60878-d224783",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d224783-Reviews-Grand_Hyatt_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 5070
+                    },
+                    "geo": {
+                        "latitude": 47.61275,
+                        "longitude": -122.33345
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/14/64/d2/41/grand-hyatt-seattle.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Inn at Virginia Mason",
+                    "key": "g60878-d100538",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100538-Reviews-Inn_at_Virginia_Mason-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.5,
+                        "count": 350
+                    },
+                    "geo": {
+                        "latitude": 47.609997,
+                        "longitude": -122.32687
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/83/a6/50/caption.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "The Boylston Hotel Capitol Hill",
+                    "key": "g60878-d34247123",
+                    "accommodation_type": "Limited Service Property",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d34247123-Reviews-The_Boylston_Hotel_Capitol_Hill-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 5,
+                        "count": 9
+                    },
+                    "geo": {
+                        "latitude": 47.614788,
+                        "longitude": -122.32376
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/83/2a/d6/our-queen-room-high-floor.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "The Oxford Seattle",
+                    "key": "g60878-d11925816",
+                    "accommodation_type": "Condominium",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d11925816-Reviews-The_Oxford_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 115
+                    },
+                    "geo": {
+                        "latitude": 47.61094,
+                        "longitude": -122.34178
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/22/9d/10/0e/the-oxford-by-kasa.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Staypineapple, Hotel FIVE, Downtown Seattle",
+                    "key": "g60878-d124048",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d124048-Reviews-Staypineapple_Hotel_FIVE_Downtown_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.3,
+                        "count": 2609
+                    },
+                    "geo": {
+                        "latitude": 47.61555,
+                        "longitude": -122.34189
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/46/05/18/hotel-five-a-staypineapple.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "The Charter Hotel Seattle, Curio Collection By Hilton",
+                    "key": "g60878-d13998848",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d13998848-Reviews-The_Charter_Hotel_Seattle_Curio_Collection_By_Hilton-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.1,
+                        "count": 776
+                    },
+                    "geo": {
+                        "latitude": 47.61089,
+                        "longitude": -122.34022
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/e4/e6/0d/barlounge.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "citizenM Seattle Pioneer Square",
+                    "key": "g60878-d24053104",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d24053104-Reviews-CitizenM_Seattle_Pioneer_Square-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.1,
+                        "count": 585
+                    },
+                    "geo": {
+                        "latitude": 47.601807,
+                        "longitude": -122.335144
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/01/54/34/lobby.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Residence Inn by Marriott Seattle Downtown/Convention Center",
+                    "key": "g60878-d12970371",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d12970371-Reviews-Residence_Inn_by_Marriott_Seattle_Downtown_Convention_Center-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.3,
+                        "count": 341
+                    },
+                    "geo": {
+                        "latitude": 47.615494,
+                        "longitude": -122.332954
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/fe/ea/b6/entrance-exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Travelodge by Wyndham Seattle by the Space Needle",
+                    "key": "g60878-d100574",
+                    "accommodation_type": "Motel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100574-Reviews-Travelodge_by_Wyndham_Seattle_by_the_Space_Needle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.3,
+                        "count": 2279
+                    },
+                    "geo": {
+                        "latitude": 47.620407,
+                        "longitude": -122.34472
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/7d/d4/2f/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "The Sound Hotel Seattle Belltown, Tapestry Collection By Hilton",
+                    "key": "g60878-d15308718",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d15308718-Reviews-The_Sound_Hotel_Seattle_Belltown_Tapestry_Collection_By_Hilton-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.7,
+                        "count": 406
+                    },
+                    "geo": {
+                        "latitude": 47.614384,
+                        "longitude": -122.34193
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/5f/2f/fd/in-the-heart-of-belltown.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Lotte Hotel Seattle",
+                    "key": "g60878-d21059395",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d21059395-Reviews-Lotte_Hotel_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.8,
+                        "count": 1506
+                    },
+                    "geo": {
+                        "latitude": 47.60521,
+                        "longitude": -122.330795
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/9f/80/4a/caption.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "EVEN Hotel Seattle Downtown - Lake Union by IHG",
+                    "key": "g60878-d13668258",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d13668258-Reviews-EVEN_Hotel_Seattle_Downtown_Lake_Union_by_IHG-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.9,
+                        "count": 112
+                    },
+                    "geo": {
+                        "latitude": 47.624397,
+                        "longitude": -122.33455
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/f8/1f/bc/welcome-to-even-hotel.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Staypineapple, Watertown, University District",
+                    "key": "g60878-d252350",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d252350-Reviews-Staypineapple_Watertown_University_District-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 2061
+                    },
+                    "geo": {
+                        "latitude": 47.65941,
+                        "longitude": -122.31758
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/1f/b4/a3/lobby-view.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Staypineapple, University Inn, University District",
+                    "key": "g60878-d100581",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100581-Reviews-Staypineapple_University_Inn_University_District-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.3,
+                        "count": 1576
+                    },
+                    "geo": {
+                        "latitude": 47.658165,
+                        "longitude": -122.317474
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/1f/b6/fe/exterior-view.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "The Alexis Royal Sonesta Hotel Seattle",
+                    "key": "g60878-d112412",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d112412-Reviews-The_Alexis_Royal_Sonesta_Hotel_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.6,
+                        "count": 2739
+                    },
+                    "geo": {
+                        "latitude": 47.60481,
+                        "longitude": -122.33685
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/b7/78/34/kimpton-alexis-hotel.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "All inclusive"
+                    ]
+                },
+                {
+                    "name": "Astra Hotel, Seattle, a Tribute Portfolio Hotel",
+                    "key": "g60878-d23869561",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d23869561-Reviews-Astra_Hotel_Seattle_a_Tribute_Portfolio_Hotel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.7,
+                        "count": 301
+                    },
+                    "geo": {
+                        "latitude": 47.62107,
+                        "longitude": -122.3369
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/fc/f4/fa/astra-hotel-seattle.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Hotel Hotel",
+                    "key": "g60878-d3440163",
+                    "accommodation_type": "Hostel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d3440163-Reviews-Hotel_Hotel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.3,
+                        "count": 142
+                    },
+                    "geo": {
+                        "latitude": 47.651207,
+                        "longitude": -122.350136
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/13/3a/0f/b0/img-20180605-172358-largejpg.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Hyatt House Seattle/downtown",
+                    "key": "g60878-d7736527",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d7736527-Reviews-Hyatt_House_Seattle_downtown-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.3,
+                        "count": 2698
+                    },
+                    "geo": {
+                        "latitude": 47.620052,
+                        "longitude": -122.34791
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/b8/3e/5b/rooftop-patio.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Kimpton Hotel Vintage Seattle by IHG",
+                    "key": "g60878-d100585",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100585-Reviews-Kimpton_Hotel_Vintage_Seattle_by_IHG-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.4,
+                        "count": 2140
+                    },
+                    "geo": {
+                        "latitude": 47.607685,
+                        "longitude": -122.33242
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/fb/3b/5c/hotel-lobby.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Hyatt At Olive 8",
+                    "key": "g60878-d1200603",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d1200603-Reviews-Hyatt_At_Olive_8-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 4125
+                    },
+                    "geo": {
+                        "latitude": 47.6138,
+                        "longitude": -122.33418
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/a3/d8/2a/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Staybridge Suites Seattle Downtown - Lake Union by IHG",
+                    "key": "g60878-d13428699",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d13428699-Reviews-Staybridge_Suites_Seattle_Downtown_Lake_Union_by_IHG-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.1,
+                        "count": 93
+                    },
+                    "geo": {
+                        "latitude": 47.62405,
+                        "longitude": -122.334564
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/13/1e/ad/4f/staybridge-suites-seattle.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "The State Hotel",
+                    "key": "g60878-d15458320",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d15458320-Reviews-The_State_Hotel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.6,
+                        "count": 517
+                    },
+                    "geo": {
+                        "latitude": 47.609417,
+                        "longitude": -122.33935
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/bc/53/1d/the-state-hotel-is-perfectly.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Homewood Suites By Hilton Seattle Downtown",
+                    "key": "g60878-d123003",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d123003-Reviews-Homewood_Suites_By_Hilton_Seattle_Downtown-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 1544
+                    },
+                    "geo": {
+                        "latitude": 47.62033,
+                        "longitude": -122.359505
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/b5/90/b4/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Staybridge Suites Seattle - Fremont by IHG",
+                    "key": "g60878-d6610266",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d6610266-Reviews-Staybridge_Suites_Seattle_Fremont_by_IHG-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4,
+                        "count": 215
+                    },
+                    "geo": {
+                        "latitude": 47.654804,
+                        "longitude": -122.346794
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/4a/6b/12/view-from-the-upper-deck.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "La Quinta Inn & Suites by Wyndham Seattle Downtown",
+                    "key": "g60878-d217807",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d217807-Reviews-La_Quinta_Inn_Suites_by_Wyndham_Seattle_Downtown-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.1,
+                        "count": 1556
+                    },
+                    "geo": {
+                        "latitude": 47.6179,
+                        "longitude": -122.33995
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/3a/1d/e5/the-hotel--v10271203.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Courtyard by Marriott Seattle Downtown/Lake Union",
+                    "key": "g60878-d223938",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d223938-Reviews-Courtyard_by_Marriott_Seattle_Downtown_Lake_Union-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4,
+                        "count": 365
+                    },
+                    "geo": {
+                        "latitude": 47.62744,
+                        "longitude": -122.339806
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/fc/27/24/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Hotel Theodore Seattle Downtown, Tapestry by Hilton",
+                    "key": "g60878-d100589",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100589-Reviews-Hotel_Theodore_Seattle_Downtown_Tapestry_by_Hilton-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.6,
+                        "count": 1060
+                    },
+                    "geo": {
+                        "latitude": 47.612385,
+                        "longitude": -122.334335
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/27/f0/ff/c1/hotel-theodore.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "W Seattle",
+                    "key": "g60878-d100586",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100586-Reviews-W_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 1784
+                    },
+                    "geo": {
+                        "latitude": 47.607517,
+                        "longitude": -122.33371
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/5b/29/3f/living-room.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Hotel Ballard",
+                    "key": "g60878-d4090071",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d4090071-Reviews-Hotel_Ballard-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.6,
+                        "count": 421
+                    },
+                    "geo": {
+                        "latitude": 47.666206,
+                        "longitude": -122.38254
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/22/28/c1/hotel-ballard.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Thompson Seattle, by Hyatt",
+                    "key": "g60878-d10031096",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d10031096-Reviews-Thompson_Seattle_by_Hyatt-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.3,
+                        "count": 2410
+                    },
+                    "geo": {
+                        "latitude": 47.610577,
+                        "longitude": -122.3412
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/c2/7e/f3/the-nest.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Level Seattle - South Lake Union",
+                    "key": "g60878-d23934771",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d23934771-Reviews-Level_Seattle_South_Lake_Union-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 375
+                    },
+                    "geo": {
+                        "latitude": 47.61887,
+                        "longitude": -122.335434
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/28/76/e2/caption.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Palihotel Seattle",
+                    "key": "g60878-d14996259",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d14996259-Reviews-Palihotel_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 695
+                    },
+                    "geo": {
+                        "latitude": 47.609776,
+                        "longitude": -122.34065
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/64/b1/03/palihotel-seattle.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Ballard Inn",
+                    "key": "g60878-d2296122",
+                    "accommodation_type": "Small Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d2296122-Reviews-Ballard_Inn-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.5,
+                        "count": 131
+                    },
+                    "geo": {
+                        "latitude": 47.666565,
+                        "longitude": -122.3832
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/13/45/0c/d5/ballard-inn.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Kimpton Palladian Hotel by IHG",
+                    "key": "g60878-d6730944",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d6730944-Reviews-Kimpton_Palladian_Hotel_by_IHG-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 921
+                    },
+                    "geo": {
+                        "latitude": 47.612064,
+                        "longitude": -122.34165
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/07/c9/2e/73/palladian-hotel-a-kimpton.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Courtyard by Marriott Seattle Downtown/Pioneer Square",
+                    "key": "g60878-d1724250",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d1724250-Reviews-Courtyard_by_Marriott_Seattle_Downtown_Pioneer_Square-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.1,
+                        "count": 972
+                    },
+                    "geo": {
+                        "latitude": 47.60286,
+                        "longitude": -122.33278
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/6a/0f/e3/lobby-sitting-area.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Hyatt Place Seattle/Downtown",
+                    "key": "g60878-d1755673",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d1755673-Reviews-Hyatt_Place_Seattle_Downtown-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 2709
+                    },
+                    "geo": {
+                        "latitude": 47.618824,
+                        "longitude": -122.34464
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/13/dc/36/76/downtown.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Hilton Motif Seattle",
+                    "key": "g60878-d275251",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d275251-Reviews-Hilton_Motif_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.1,
+                        "count": 2281
+                    },
+                    "geo": {
+                        "latitude": 47.610016,
+                        "longitude": -122.335464
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/d2/65/33/caption.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Four Points by Sheraton Downtown Seattle Center",
+                    "key": "g60878-d124264",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d124264-Reviews-Four_Points_by_Sheraton_Downtown_Seattle_Center-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4,
+                        "count": 1118
+                    },
+                    "geo": {
+                        "latitude": 47.6255,
+                        "longitude": -122.344765
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/59/e9/87/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Fairfield by Marriott Inn & Suites Seattle Downtown/Seattle Center",
+                    "key": "g60878-d123004",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d123004-Reviews-Fairfield_by_Marriott_Inn_Suites_Seattle_Downtown_Seattle_Center-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.6,
+                        "count": 67
+                    },
+                    "geo": {
+                        "latitude": 47.620533,
+                        "longitude": -122.34324
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/01/98/0e/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "AC Hotel by Marriott Seattle Downtown",
+                    "key": "g60878-d28043758",
+                    "accommodation_type": "Small Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d28043758-Reviews-AC_Hotel_by_Marriott_Seattle_Downtown-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 54
+                    },
+                    "geo": {
+                        "latitude": 47.619217,
+                        "longitude": -122.33058
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/69/03/a3/lobby-bar.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Hotel Nexus, BW Signature Collection",
+                    "key": "g60878-d124044",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d124044-Reviews-Hotel_Nexus_BW_Signature_Collection-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.6,
+                        "count": 1311
+                    },
+                    "geo": {
+                        "latitude": 47.709152,
+                        "longitude": -122.33244
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/6c/ac/59/hotel-nexus-seattle.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Residence Inn by Marriott Seattle Downtown/Lake Union",
+                    "key": "g60878-d224856",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d224856-Reviews-Residence_Inn_by_Marriott_Seattle_Downtown_Lake_Union-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.1,
+                        "count": 1028
+                    },
+                    "geo": {
+                        "latitude": 47.626358,
+                        "longitude": -122.333984
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/e2/c7/ee/guestroom-balcony.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Silver Cloud Hotel Seattle - University District",
+                    "key": "g60878-d123021",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d123021-Reviews-Silver_Cloud_Hotel_Seattle_University_District-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.6,
+                        "count": 412
+                    },
+                    "geo": {
+                        "latitude": 47.665974,
+                        "longitude": -122.3002
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/be/8f/91/hotel-exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "The Green Tortoise Hostel Seattle",
+                    "key": "g60878-d123038",
+                    "accommodation_type": "Hostel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d123038-Reviews-The_Green_Tortoise_Hostel_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 657
+                    },
+                    "geo": {
+                        "latitude": 47.608883,
+                        "longitude": -122.33957
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/13/f1/72/the-green-tortoise-hostel.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Courtyard by Marriott Seattle Northgate",
+                    "key": "g60878-d19368179",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d19368179-Reviews-Courtyard_by_Marriott_Seattle_Northgate-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.8,
+                        "count": 44
+                    },
+                    "geo": {
+                        "latitude": 47.707893,
+                        "longitude": -122.33445
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/6a/15/c0/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Days Inn by Wyndham Seattle Aurora",
+                    "key": "g60878-d216847",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d216847-Reviews-Days_Inn_by_Wyndham_Seattle_Aurora-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3,
+                        "count": 563
+                    },
+                    "geo": {
+                        "latitude": 47.771313,
+                        "longitude": -122.34658
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/06/f7/23/fc/days-inn-seattle-north.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Hilton Garden Inn Seattle Downtown",
+                    "key": "g60878-d8148055",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d8148055-Reviews-Hilton_Garden_Inn_Seattle_Downtown-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.1,
+                        "count": 962
+                    },
+                    "geo": {
+                        "latitude": 47.616493,
+                        "longitude": -122.33246
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/e2/2c/06/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Best Motel",
+                    "key": "g60878-d9775889",
+                    "accommodation_type": "Small Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d9775889-Reviews-Best_Motel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4,
+                        "count": 5
+                    },
+                    "geo": {
+                        "latitude": 47.717216,
+                        "longitude": -122.34559
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/86/98/1f/7.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Kimpton Hotel Monaco Seattle by IHG",
+                    "key": "g60878-d100504",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100504-Reviews-Kimpton_Hotel_Monaco_Seattle_by_IHG-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 30
+                    },
+                    "geo": {
+                        "latitude": 47.607044,
+                        "longitude": -122.334076
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/6c/f2/81/lobby--v11250365.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "MarQueen Hotel",
+                    "key": "g60878-d100540",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100540-Reviews-MarQueen_Hotel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4,
+                        "count": 1536
+                    },
+                    "geo": {
+                        "latitude": 47.625034,
+                        "longitude": -122.35655
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/a6/8a/b1/queen-anne-suite.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Reside Seattle Downtown, A Wyndham Residence",
+                    "key": "g60878-d27152280",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d27152280-Reviews-Reside_Seattle_Downtown_A_Wyndham_Residence-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.4,
+                        "count": 31
+                    },
+                    "geo": {
+                        "latitude": 47.610115,
+                        "longitude": -122.340744
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/b4/a2/1d/caption.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Ace Hotel Seattle",
+                    "key": "g60878-d100509",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100509-Reviews-Ace_Hotel_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 516
+                    },
+                    "geo": {
+                        "latitude": 47.61437,
+                        "longitude": -122.34884
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1f/b8/80/c1/photo4jpg.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Moore Hotel",
+                    "key": "g60878-d100544",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100544-Reviews-Moore_Hotel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4,
+                        "count": 1295
+                    },
+                    "geo": {
+                        "latitude": 47.611664,
+                        "longitude": -122.34131
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/b8/ac/16/moore-hotel.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Residence Inn by Marriott Seattle University District",
+                    "key": "g60878-d7911232",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d7911232-Reviews-Residence_Inn_by_Marriott_Seattle_University_District-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.4,
+                        "count": 216
+                    },
+                    "geo": {
+                        "latitude": 47.66161,
+                        "longitude": -122.31569
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/fd/5a/ed/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "College Inn Hotel",
+                    "key": "g60878-d122998",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d122998-Reviews-College_Inn_Hotel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.7,
+                        "count": 37
+                    },
+                    "geo": {
+                        "latitude": 47.655464,
+                        "longitude": -122.313095
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/85/9b/3e/the-exterior-of-our-historic.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Element by Marriott Seattle Downtown",
+                    "key": "g60878-d33228406",
+                    "accommodation_type": "Small Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d33228406-Reviews-Element_by_Marriott_Seattle_Downtown-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.8,
+                        "count": 19
+                    },
+                    "geo": {
+                        "latitude": 47.624958,
+                        "longitude": -122.34457
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/0c/f6/a7/hotel-entryway-at-night.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Graduate By Hilton Seattle",
+                    "key": "g60878-d115755",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d115755-Reviews-Graduate_By_Hilton_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.3,
+                        "count": 436
+                    },
+                    "geo": {
+                        "latitude": 47.661533,
+                        "longitude": -122.31432
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/4c/60/32/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "1 Hotel Seattle",
+                    "key": "g60878-d614244",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d614244-Reviews-1_Hotel_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.7,
+                        "count": 231
+                    },
+                    "geo": {
+                        "latitude": 47.61813,
+                        "longitude": -122.33751
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/d9/e9/29/alder-house-with-space.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Baroness Hotel",
+                    "key": "g60878-d1130160",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d1130160-Reviews-Baroness_Hotel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.4,
+                        "count": 145
+                    },
+                    "geo": {
+                        "latitude": 47.609436,
+                        "longitude": -122.326096
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/a8/3e/d6/caption.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Moxy Seattle Downtown",
+                    "key": "g60878-d12864775",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d12864775-Reviews-Moxy_Seattle_Downtown-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.8,
+                        "count": 230
+                    },
+                    "geo": {
+                        "latitude": 47.62338,
+                        "longitude": -122.33623
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/fe/cd/c2/lobby.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Marco Polo Motel",
+                    "key": "g60878-d123032",
+                    "accommodation_type": "Motel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d123032-Reviews-Marco_Polo_Motel-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.1,
+                        "count": 141
+                    },
+                    "geo": {
+                        "latitude": 47.65758,
+                        "longitude": -122.34701
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/bf/64/8b/estacionamento-em-frente.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "The Grove West Seattle Inn",
+                    "key": "g60878-d224865",
+                    "accommodation_type": "Motel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d224865-Reviews-The_Grove_West_Seattle_Inn-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.2,
+                        "count": 476
+                    },
+                    "geo": {
+                        "latitude": 47.561214,
+                        "longitude": -122.37731
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/cd/4e/df/the-grove-west-seattle.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "SpringHill Suites by Marriott Seattle Downtown/South Lake Union",
+                    "key": "g60878-d115754",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d115754-Reviews-SpringHill_Suites_by_Marriott_Seattle_Downtown_South_Lake_Union-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.9,
+                        "count": 973
+                    },
+                    "geo": {
+                        "latitude": 47.617813,
+                        "longitude": -122.32982
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/0a/3a/41/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Days Inn by Wyndham Seattle North of Downtown",
+                    "key": "g60878-d1105065",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d1105065-Reviews-Days_Inn_by_Wyndham_Seattle_North_of_Downtown-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3,
+                        "count": 507
+                    },
+                    "geo": {
+                        "latitude": 47.69517,
+                        "longitude": -122.34396
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/26/07/4f/a2/very-roomy-double-queen.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Residence Inn by Marriott Seattle The District at Northgate",
+                    "key": "g60878-d32978172",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d32978172-Reviews-Residence_Inn_by_Marriott_Seattle_The_District_at_Northgate-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 12
+                    },
+                    "geo": {
+                        "latitude": 47.70631,
+                        "longitude": -122.32799
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/8b/cf/a7/caption.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Travelodge by Wyndham Seattle North of Downtown",
+                    "key": "g60878-d122995",
+                    "accommodation_type": "Inn",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d122995-Reviews-Travelodge_by_Wyndham_Seattle_North_of_Downtown-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 3.2,
+                        "count": 544
+                    },
+                    "geo": {
+                        "latitude": 47.69126,
+                        "longitude": -122.34416
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/b8/b9/27/bathroom-door-in-distance.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "Breakfast included"
+                    ]
+                },
+                {
+                    "name": "Kasa Capitol Hill Seattle",
+                    "key": "g60878-d24184487",
+                    "accommodation_type": "Specialty Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d24184487-Reviews-Kasa_Capitol_Hill_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.5,
+                        "count": 14
+                    },
+                    "geo": {
+                        "latitude": 47.615192,
+                        "longitude": -122.32846
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/24/d5/17/e1/sonder-pivot.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "The Dylan. a Baymont by Wyndham",
+                    "key": "g60878-d33953123",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d33953123-Reviews-The_Dylan_a_Baymont_by_Wyndham-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 2.8,
+                        "count": 17
+                    },
+                    "geo": {
+                        "latitude": 47.615078,
+                        "longitude": -122.340645
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/96/a2/42/exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Four Seasons Hotel Seattle",
+                    "key": "g60878-d1152288",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d1152288-Reviews-Four_Seasons_Hotel_Seattle-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.7,
+                        "count": 1975
+                    },
+                    "geo": {
+                        "latitude": 47.60768,
+                        "longitude": -122.3393
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/9b/f1/9f/four-seasons-hotel-seattle.jpg",
+                    "mentions": [],
+                    "merchandising_labels": []
+                },
+                {
+                    "name": "Hotel 1000 - The Unbound Collection by Hyatt",
+                    "key": "g60878-d613399",
+                    "accommodation_type": "Hotel",
+                    "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d613399-Reviews-Hotel_1000_The_Unbound_Collection_by_Hyatt-Seattle_Washington.html",
+                    "review_summary": {
+                        "rating": 4.6,
+                        "count": 794
+                    },
+                    "geo": {
+                        "latitude": 47.605087,
+                        "longitude": -122.33609
+                    },
+                    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/3a/f6/d0/hotel-1000-exterior.jpg",
+                    "mentions": [],
+                    "merchandising_labels": [
+                        "All inclusive"
+                    ]
+                }
+            ]
+        },
+        "timestamp": 1795758187955
+    }
+}
