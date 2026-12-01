@@ -1,0 +1,12 @@
+{
+  "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/ArcGIS/rest/services/SPD_Boundaries/FeatureServer/0/query",
+  "parameters": {
+    "where": "1=1",
+    "outFields": "neighborhood",
+    "returnGeometry": "true",
+    "outSR": 4326,
+    "f": "geojson"
+  },
+  "error": "HTTPSConnectionPool(host='services.arcgis.com', port=443): Max retries exceeded with url: /ZOyb2t4B0UYuYNYH/ArcGIS/rest/services/SPD_Boundaries/FeatureServer/0/query?where=1%3D1&outFields=neighborhood&returnGeometry=true&outSR=4326&f=geojson (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000281C4338980>: Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions'))",
+  "retrieved_at": "2026-11-30T04:29:20.438355+00:00"
+}
