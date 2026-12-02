@@ -62,7 +62,7 @@ _SPEC = {   # key: (function name, [module candidates], mock function)
     "t2": ("get_monthly_outlook", ["src.analytics.neighborhood_outlook"], _mock.get_monthly_outlook),
     "t6": ("get_best_months", ["src.analytics.best_months"], _mock.get_best_months),
     "t4_search": ("search_hotels", ["src.travel.hotel_search"], _mock.search_hotels),
-    "t4_nearby": ("get_nearby_hotels", ["src.travel.hotel_search", "travel.geospatial"],
+    "t4_nearby": ("get_nearby_hotels", ["src.travel.hotel_search", "src.travel.geospatial"],
                   _mock.get_nearby_hotels),
     "t8_attractions": ("rank_attractions", ["src.travel.recommendations"], _mock.rank_attractions),
     "t8_neighborhoods": ("rank_neighborhoods", ["src.travel.recommendations"],

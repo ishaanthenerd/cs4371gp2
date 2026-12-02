@@ -6,7 +6,7 @@ the Task 1 monthly averages, and writes:
     t3_llm_answers.json, t3_comparison.csv, t3_metrics.txt
 
 Usage:
-    python task3_llm_comparison.py          # run from the repo root
+    python llm_comparison.py          # run from the repo root
     (defaults: --parquet outputs/neighbourhood_month.parquet --out-dir outputs;
      the parquet path may be a Spark output directory)
 
