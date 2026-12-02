@@ -8,9 +8,11 @@ from pathlib import Path
 import pandas as pd
 
 if __package__:
+    from .compatibility import effective_budget, hotel_fields, full_catalog
     from .hotel_api import APIError, iter_hotels, get_hotel_rates, summarize_rates, validate_stay, OUTPUT_DIR
     from .geospatial import load_boundaries, get_neighborhood, normalize_neighborhood, haversine
 else:
+    from compatibility import effective_budget, hotel_fields, full_catalog
     from hotel_api import APIError, iter_hotels, get_hotel_rates, summarize_rates, validate_stay, OUTPUT_DIR
     from geospatial import load_boundaries, get_neighborhood, normalize_neighborhood, haversine
 
@@ -32,6 +34,7 @@ def search_hotels(check_in, nights, guests=2, budget=180, hotel_count=50,
     Does not make a reservation. No Task 2 file is needed.
     """
     check_out = validate_stay(check_in, nights, guests)
+    budget = effective_budget(budget)
     if not math.isfinite(budget) or budget <= 0:
         raise ValueError('Budget must be positive and finite.')
     if not isinstance(hotel_count, int) or isinstance(hotel_count, bool) or hotel_count < 1:
@@ -91,7 +94,8 @@ def search_hotels(check_in, nights, guests=2, budget=180, hotel_count=50,
     for column in HOTEL_COLUMNS:
         if column not in df:
             df[column] = None
-    return df.sort_values(['cheapest_nightly_price', 'hotel_key'], na_position='last').reset_index(drop=True)
+    df = df.sort_values(['cheapest_nightly_price', 'hotel_key'], na_position='last').reset_index(drop=True)
+    return hotel_fields(df, preserve_catalog=True)
 
 
 def load_task2_top_five(path, month):
@@ -157,6 +161,11 @@ def find_nearby_hotels(selected_hotel_key, hotels, radius_km=2.0):
     return df.reset_index(drop=True)
 
 
+def get_nearby_hotels(hotel_id, hotels, radius_km=2.0):
+    """Task 5 interface; accepts its normalized hotel table and retained catalog."""
+    return hotel_fields(find_nearby_hotels(hotel_id, full_catalog(hotels), radius_km))
+
+
 def export_results(hotels, selected_keys=None, output_dir=OUTPUT_DIR, preliminary=False):
     output_dir = Path(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -168,7 +177,7 @@ def export_results(hotels, selected_keys=None, output_dir=OUTPUT_DIR, preliminar
         raise ValueError('Select at least two distinct hotels for the nearby CSV.')
     nearby = pd.concat([find_nearby_hotels(k, hotels) for k in dict.fromkeys(selected_keys)], ignore_index=True)
     suffix = '_preliminary' if preliminary else ''
-    hotels.to_csv(output_dir / f't4_hotels{suffix}.csv', index=False)
+    hotels.drop(columns=['_travel_catalog_json'], errors='ignore').to_csv(output_dir / f't4_hotels{suffix}.csv', index=False)
     nearby.to_csv(output_dir / f't4_nearby{suffix}.csv', index=False)
     return nearby, selected_keys
 
