@@ -1,0 +1,8 @@
+{
+  "url": "https://overpass-api.de/api/interpreter",
+  "parameters": {
+    "data": "[out:json][timeout:25];(nwr[\"tourism\"~\"^(museum|gallery|viewpoint|zoo|aquarium|theme_park|attraction)$\"][\"name\"](47.4932038970707,-122.441230245352,47.7341653686657,-122.235291827001);nwr[\"leisure\"=\"park\"][\"name\"](47.4932038970707,-122.441230245352,47.7341653686657,-122.235291827001););out center;"
+  },
+  "error": "406 Client Error: Not Acceptable for url: https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%3B%28nwr%5B%22tourism%22~%22%5E%28museum%7Cgallery%7Cviewpoint%7Czoo%7Caquarium%7Ctheme_park%7Cattraction%29%24%22%5D%5B%22name%22%5D%2847.4932038970707%2C-122.441230245352%2C47.7341653686657%2C-122.235291827001%29%3Bnwr%5B%22leisure%22%3D%22park%22%5D%5B%22name%22%5D%2847.4932038970707%2C-122.441230245352%2C47.7341653686657%2C-122.235291827001%29%3B%29%3Bout+center%3B",
+  "retrieved_at": "2026-11-30T05:13:27.292842+00:00"
+}

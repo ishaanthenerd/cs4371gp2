@@ -1,0 +1,18 @@
+{
+  "retrieved_at": "2026-11-30T05:16:53.779124+00:00",
+  "cache_age_hours": 0.007072861666666667,
+  "service_error": null,
+  "data_source": "cached",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_base_timestamp": "2026-11-30T05:15:35Z",
+  "query": "[out:json][timeout:25];(nwr[\"tourism\"~\"^(museum|gallery|viewpoint|zoo|aquarium|theme_park|attraction)$\"][\"name\"](47.4932038970707,-122.441230245352,47.7341653686657,-122.235291827001);nwr[\"leisure\"=\"park\"][\"name\"](47.4932038970707,-122.441230245352,47.7341653686657,-122.235291827001););out center;",
+  "attribution": "OpenStreetMap contributors (ODbL); https://www.openstreetmap.org/copyright",
+  "month": 3,
+  "budget": 180.0,
+  "hotel_file": "C:\\Users\\samvr\\OneDrive\\Documents\\Senior Year\\Big Data\\cs4371gp2\\SafeStay-Seattle\\outputs\\t4_hotels_preliminary.csv",
+  "hotel_sha256": "ee05cd3194b63105c48524ad6d99f1815a31a387c8b852ea0a22a44ded154a0c",
+  "generated_at": "2026-11-30T05:17:30.684458+00:00",
+  "status": "provisional_pending_task2",
+  "hotel_check_in": "2027-03-12",
+  "hotel_check_out": "2027-03-15"
+}
