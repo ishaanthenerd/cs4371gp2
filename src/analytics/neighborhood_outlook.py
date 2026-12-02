@@ -5,7 +5,7 @@ import pandas as pd
 
 from pathlib import Path
 
-from src.analytics.llm_utils import call_llm, validate_numbers
+from src.llm.llm_utils import call_llm, validate_numbers
 
 
 # ==========================================

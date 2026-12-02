@@ -38,10 +38,17 @@ shows a MOCK DATA warning (see SOURCE_STATUS). Set SAFESTAY_USE_MOCK=1 to force 
 import importlib
 import os
 from datetime import date, datetime, timedelta, timezone
+import sys
+from pathlib import Path
 
 import pandas as pd
 
 import mock_services as _mock
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
 MAX_DAYS_AHEAD = 335      # Task 4: prices exist only for about 11 months ahead
 NO_BUDGET = 10_000        # used when the user gave no budget (so nothing is filtered out)
@@ -52,13 +59,13 @@ GUEST_PRICING_NOTE = ("Prices come from Xotelo and are quoted per room for the d
 
 # ----------------------------------------------------------------- importing
 _SPEC = {   # key: (function name, [module candidates], mock function)
-    "t2": ("get_monthly_outlook", ["analytics.neighborhood_outlook"], _mock.get_monthly_outlook),
-    "t6": ("get_best_months", ["analytics.best_months"], _mock.get_best_months),
-    "t4_search": ("search_hotels", ["travel.hotel_search"], _mock.search_hotels),
-    "t4_nearby": ("get_nearby_hotels", ["travel.hotel_search", "travel.geospatial"],
+    "t2": ("get_monthly_outlook", ["src.analytics.neighborhood_outlook"], _mock.get_monthly_outlook),
+    "t6": ("get_best_months", ["src.analytics.best_months"], _mock.get_best_months),
+    "t4_search": ("search_hotels", ["src.travel.hotel_search"], _mock.search_hotels),
+    "t4_nearby": ("get_nearby_hotels", ["src.travel.hotel_search", "travel.geospatial"],
                   _mock.get_nearby_hotels),
-    "t8_attractions": ("rank_attractions", ["travel.recommendations"], _mock.rank_attractions),
-    "t8_neighborhoods": ("rank_neighborhoods", ["travel.recommendations"],
+    "t8_attractions": ("rank_attractions", ["src.travel.recommendations"], _mock.rank_attractions),
+    "t8_neighborhoods": ("rank_neighborhoods", ["src.travel.recommendations"],
                          _mock.rank_neighborhoods),
 }
 _fn, SOURCE_STATUS = {}, {}
@@ -69,7 +76,7 @@ for _key, (_name, _modules, _mock_fn) in _SPEC.items():
     _errors = []
     for _mod in _modules:
         try:
-            _found = getattr(importlib.import_module(_mod), _name, None)
+            _found = getattr(importlib.import_module(_mod, package=__package__), _name, None)
         except Exception as _exc:                       # missing module or error inside it
             _errors.append(f"{_mod}: {type(_exc).__name__}: {_exc}")
             continue
@@ -87,7 +94,7 @@ IS_MOCK = bool(MOCK_SOURCES)
 _ALIASES = {
     "outlook": {"monthly_average": "monthly_avg", "avg_incidents": "monthly_avg",
                 "city_share": "city_share_pct", "persons": "persons_avg",
-                "property": "property_avg", "neighbourhood": "neighborhood"},
+                "property": "property_avg", "neighbourhood": "neighborhood", "avg_persons_incidents": "persons_avg", "avg_property_incidents": "property_avg"},
     "hotels": {"hotel_key": "hotel_id", "hotel": "name", "hotel_name": "name", "lat": "latitude",
                "lon": "longitude", "lng": "longitude", "price_per_night": "nightly_price",
                "cheapest_nightly_price": "nightly_price", "total": "total_price",
