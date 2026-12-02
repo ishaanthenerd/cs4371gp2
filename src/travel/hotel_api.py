@@ -11,8 +11,8 @@ from datetime import datetime, timezone, timedelta, date
 BASE_URL = "https://data.xotelo.com/api"
 SEATTLE_KEY = "g60878"
 
-PROJECT_DIR = Path(__file__).resolve().parent[1]
-CACHE_DIR = PROJECT_DIR / "cache" / "hotels"
+PROJECT_DIR = Path(__file__).resolve().parent
+CACHE_DIR = PROJECT_DIR / "cache/hotels"
 OUTPUT_DIR = PROJECT_DIR / "outputs"
 
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
