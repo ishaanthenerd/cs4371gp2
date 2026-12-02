@@ -3,7 +3,6 @@ import argparse
 import hashlib
 import json
 import math
-import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -11,10 +10,13 @@ import pandas as pd
 import requests
 
 ROOT = Path(__file__).resolve().parent
-TASK4 = ROOT.parent / 'SafeStay-Seattle'
-sys.path.insert(0, str(TASK4))
-from geospatial import load_boundaries, get_neighborhood, haversine
-from hotel_api import APIError, write_json
+TASK4 = ROOT
+if __package__:
+    from .geospatial import load_boundaries, get_neighborhood, haversine
+    from .hotel_api import APIError, write_json
+else:
+    from geospatial import load_boundaries, get_neighborhood, haversine
+    from hotel_api import APIError, write_json
 
 ENDPOINT = 'https://overpass-api.de/api/interpreter'
 TOURISM = ('museum', 'gallery', 'viewpoint', 'zoo', 'aquarium', 'theme_park', 'attraction')
@@ -47,7 +49,7 @@ def fetch_attractions(boundaries, offline=False, refresh=False, endpoint=ENDPOIN
     # Separate endpoint caches so changing servers cannot mislabel provenance.
     server_key = hashlib.sha256(endpoint.encode()).hexdigest()[:12]
     query_key = hashlib.sha256(query.encode()).hexdigest()
-    cache = ROOT/'cache'/server_key/f'{query_key}.json'
+    cache = ROOT/'cache'/'overpass'/server_key/f'{query_key}.json'
 
     def read_cache(error=None):
         try:

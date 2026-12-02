@@ -3,7 +3,10 @@ import math
 import json
 from pathlib import Path
 
-from hotel_api import get_response, write_json, APIError, PROJECT_DIR
+if __package__:
+    from .hotel_api import get_response, write_json, APIError, PROJECT_DIR
+else:
+    from hotel_api import get_response, write_json, APIError, PROJECT_DIR
 
 BOUNDARY_URL = 'https://services.arcgis.com/ZOyb2t4B0UYuYNYH/ArcGIS/rest/services/SPD_Boundaries/FeatureServer/0/query'
 BOUNDARY_PATH = PROJECT_DIR / 'data/boundaries/seattle_neighborhoods.geojson'

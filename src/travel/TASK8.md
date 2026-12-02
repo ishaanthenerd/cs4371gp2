@@ -1,6 +1,6 @@
 # Task 8: Seattle places and neighborhoods
 
-Standalone work in progress, separate from Task 4. Reuses its handwritten ray casting,
+Task 8 work in progress, sharing the travel package with Task 4. Reuses its handwritten ray casting,
 haversine distance and Seattle MCPP boundaries. Task 8 keeps its own dated HTTP cache.
 No API key is needed for the public Overpass endpoint. Python dependencies: pandas, requests.
 The default is overpass-api.de, queried by POST with a project User-Agent.
@@ -10,14 +10,14 @@ Private.coffee server timed out during testing; `--endpoint` remains available.
 From the repository root:
 
 ```powershell
-python -m pip install -r Task8/requirements.txt
-python Task8/task8.py --month 3 --budget 180
-python Task8/task8.py --month 3 --budget 180 --offline
-python -m unittest discover -s Task8 -p test_task8.py -v
+python -m pip install -r src/travel/requirements.txt
+python -m src.travel.task8 --month 3 --budget 180
+python -m src.travel.task8 --month 3 --budget 180 --offline
+python -m unittest discover -s src/travel/tests -p test_task8.py -v
 ```
 
 `--hotels PATH` selects a Task 4 hotel CSV. The default prefers
-`SafeStay-Seattle/outputs/t4_hotels.csv`, falling back to its preliminary counterpart.
+`src/travel/outputs/t4_hotels.csv`, falling back to its preliminary counterpart.
 `--refresh` fetches updated OSM data; `--offline` requires matching saved data and
 boundaries. `--output-dir PATH` changes the destination. `--endpoint URL` selects an
 Overpass interpreter; each server has a separate cache. Cache files contain original
@@ -39,7 +39,7 @@ responses and expose the service error and cache age. No repeated polling is use
 - Export all ranked rows and show the top 10 places and top 5 neighborhoods in a
   deterministic summary. Blank incident columns explicitly mean pending Task 2.
 
-Outputs in `Task8/outputs/`:
+Outputs in `src/travel/outputs/`:
 
 - `t8_attractions_<month>.csv`
 - `t8_neighbourhoods_<month>.csv`

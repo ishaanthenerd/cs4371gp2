@@ -7,8 +7,13 @@ from pathlib import Path
 
 import pandas as pd
 
-from hotel_api import APIError, iter_hotels, get_hotel_rates, summarize_rates, validate_stay, OUTPUT_DIR
-from geospatial import load_boundaries, get_neighborhood, normalize_neighborhood, haversine
+if __package__:
+    from .hotel_api import APIError, iter_hotels, get_hotel_rates, summarize_rates, validate_stay, OUTPUT_DIR
+    from .geospatial import load_boundaries, get_neighborhood, normalize_neighborhood, haversine
+else:
+    from hotel_api import APIError, iter_hotels, get_hotel_rates, summarize_rates, validate_stay, OUTPUT_DIR
+    from geospatial import load_boundaries, get_neighborhood, normalize_neighborhood, haversine
+
 
 HOTEL_COLUMNS = ['hotel_key', 'hotel_name', 'latitude', 'longitude', 'neighborhood',
                  'check_in', 'check_out', 'nights', 'guests', 'rooms', 'currency',

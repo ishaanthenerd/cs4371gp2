@@ -8,9 +8,9 @@ from unittest.mock import patch, Mock
 import pandas as pd
 import requests
 
-from geospatial import point_in_polygon, get_neighborhood, haversine
-from hotel_api import get_response, summarize_rates, APIError, validate_stay, validate_xotelo
-from hotel_search import search_hotels, choose_cheapest, find_nearby_hotels, load_task2_top_five, export_results
+from src.travel.geospatial import point_in_polygon, get_neighborhood, haversine
+from src.travel.hotel_api import get_response, summarize_rates, APIError, validate_stay, validate_xotelo
+from src.travel.hotel_search import search_hotels, choose_cheapest, find_nearby_hotels, load_task2_top_five, export_results
 
 # Synthetic geometry for unit tests only; not actual Seattle boundaries.
 def ring(x1,y1,x2,y2):
@@ -71,7 +71,7 @@ class TestPrices(unittest.TestCase):
         response.raise_for_status.return_value = None
         def validate(data):
             validate_xotelo(data,'rates')
-        with tempfile.TemporaryDirectory() as tmp, patch('hotel_api.requests.get',return_value=response) as request, patch('hotel_api.time.sleep'):
+        with tempfile.TemporaryDirectory() as tmp, patch('src.travel.hotel_api.requests.get',return_value=response) as request, patch('src.travel.hotel_api.time.sleep'):
             url = 'https://example.test/rates'
             _,meta = get_response(url,{'date':'A'},tmp,validate)
             self.assertEqual(meta['data_source'],'live')
@@ -96,7 +96,7 @@ class TestIntegration(unittest.TestCase):
             return {'rates':[{'name':'A','rate':100+int(key)*10}], 'service_error':None,
                     'retrieved_at':'2026-11-28T00:00:00+00:00','data_source':'cached','cache_age_hours':1}
         start = (date.today()+timedelta(days=30)).isoformat()
-        with patch('hotel_search.iter_hotels',return_value=iter(listings)), patch('hotel_search.get_hotel_rates',side_effect=rates):
+        with patch('src.travel.hotel_search.iter_hotels',return_value=iter(listings)), patch('src.travel.hotel_search.get_hotel_rates',side_effect=rates):
             hotels = search_hotels(start,3,2,180,4,boundaries=BOUNDARIES)
         self.assertEqual(len(hotels),4)
         pending = choose_cheapest(hotels,180)

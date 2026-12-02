@@ -5,7 +5,7 @@ from unittest.mock import patch, Mock
 
 import pandas as pd
 import requests
-import task8 as t
+from src.travel import task8 as t
 
 BOUNDARIES = {'features': [{'properties': {'neighborhood': 'Test'},
     'geometry': {'type': 'Polygon', 'coordinates': [[[0, 0], [1, 0], [1, 1], [0, 1], [0, 0]]]}}]}
@@ -60,7 +60,7 @@ class Task8Tests(unittest.TestCase):
         response = Mock()
         response.json.return_value = {'elements': [element()]}
         with tempfile.TemporaryDirectory() as tmp, patch.object(t, 'ROOT', Path(tmp)), \
-                patch('task8.requests.post', return_value=response) as request:
+                patch.object(t.requests, 'post', return_value=response) as request:
             _, meta = t.fetch_attractions(BOUNDARIES)
             self.assertEqual(meta['data_source'], 'live')
             t.fetch_attractions(BOUNDARIES, offline=True)

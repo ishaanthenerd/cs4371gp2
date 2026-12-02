@@ -44,7 +44,7 @@ def get_response(url, params, cache_dir, validator, refresh=False, offline=False
     digest = hashlib.sha256(json.dumps(params, sort_keys=True).encode()).hexdigest()
     cache_path = Path(cache_dir) / f'{endpoint}_{digest}.json'
     # Earlier runs from the repository root saved hotel responses there.
-    legacy_path = PROJECT_DIR.parent / 'cache/hotels' / cache_path.name
+    legacy_path = PROJECT_DIR.parents[1] / 'cache/hotels' / cache_path.name
     read_path = (legacy_path if Path(cache_dir) == CACHE_DIR and
                  not cache_path.exists() and legacy_path.exists() else cache_path)
 
