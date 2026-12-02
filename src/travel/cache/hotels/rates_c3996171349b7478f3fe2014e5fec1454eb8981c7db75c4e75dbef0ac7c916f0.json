@@ -1,0 +1,47 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d100527",
+    "chk_in": "2027-02-10",
+    "chk_out": "2027-02-13",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-02T19:20:52.077057+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-02-10",
+      "chk_out": "2027-02-13",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 168,
+          "tax": null
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 158,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 158,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 171,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796239248410
+  }
+}

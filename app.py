@@ -115,10 +115,11 @@ with st.sidebar:
         st.warning("MOCK DATA for: " + ", ".join(ds.MOCK_SOURCES))
     
     # debug
-    # st.subheader("Trip details collected")
-    # st.json(st.session_state.trip_state["details"])
-    # st.caption("GROQ_API_KEY: " + ("configured" if os.getenv("GROQ_API_KEY") else "MISSING"))
-    # st.caption(f"Outputs folder: {OUTPUTS_DIR}")
+    st.header("DEV - DEBUG")
+    st.subheader("Trip details collected")
+    st.json(st.session_state.trip_state["details"])
+    st.caption("GROQ_API_KEY: " + ("configured" if os.getenv("GROQ_API_KEY") else "MISSING"))
+    st.caption(f"Outputs folder: {OUTPUTS_DIR}")
 
 CHAT_HINT = "e.g. 3 nights from July 10, 2027, 2 guests, $180 a night, museums"
 has_reply = any(m["role"] == "assistant" for m in st.session_state.messages)

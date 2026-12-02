@@ -1,0 +1,124 @@
+NOTES
+-----
+No info given about total / external API calls, only llm API calls given --> this is fine
+
+Test 1
+------
+Stats: 265.92 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-03-12","nights":2,"guests":2,"max_price_per_night":150,"month":3}
+Behavior: Answered, preferences is not in the JSON but that's ok because it's blank in the answer
+
+Test 2
+------
+
+
+Test 3
+------
+
+
+Test 4
+------
+
+
+Test 5
+------
+
+
+Test 6
+------
+
+
+Test 7
+------
+
+
+Test 8
+------
+
+
+Test 9
+------
+
+
+Test 10
+-------
+
+
+Test 11
+-------
+
+
+Test 12
+-------
+
+
+Test 13
+-------
+
+
+Test 14
+-------
+
+
+Test 15
+-------
+
+
+Test 16
+-------
+
+
+Test 17
+-------
+
+
+Test 18
+-------
+
+
+Test 19
+-------
+
+
+Test 20
+-------
+
+
+Test 1 (cache)
+--------------
+
+
+Test 2 (cache)
+--------------
+
+
+Test 3 (cache)
+--------------
+
+
+Test 4 (cache)
+--------------
+
+
+Test 8 (cache)
+--------------
+
+
+Test 12 (cache)
+---------------
+
+
+Test 13 (cache)
+---------------
+
+
+Test 14 (cache)
+---------------
+
+
+Test 19 (cache)
+---------------
+
+
+Test 20 (cache)
+---------------
