@@ -1,0 +1,53 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d13142954",
+    "chk_in": "2027-09-05",
+    "chk_out": "2027-09-09",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-03T00:19:41.025372+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-09-05",
+      "chk_out": "2027-09-09",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 309,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 292,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 293,
+          "tax": null
+        },
+        {
+          "code": "HiltonImages",
+          "name": "Embassy",
+          "rate": 292,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 292,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796257177376
+  }
+}

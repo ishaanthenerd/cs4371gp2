@@ -1,0 +1,53 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d100554",
+    "chk_in": "2027-07-09",
+    "chk_out": "2027-07-12",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-03T00:12:58.611911+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-07-09",
+      "chk_out": "2027-07-12",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "Marriott1",
+          "name": "Renaissance Hotels",
+          "rate": 321,
+          "tax": null
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 350,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 362,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 382,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 350,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796256774822
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d100570",
+    "chk_in": "2027-01-10",
+    "chk_out": "2027-01-13",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-02T23:55:10.673551+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-01-10",
+      "chk_out": "2027-01-13",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "Marriott1",
+          "name": "Westin.com",
+          "rate": 214,
+          "tax": null
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 210,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 209,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 214,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 214,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796255706981
+  }
+}

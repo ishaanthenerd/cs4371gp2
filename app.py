@@ -106,7 +106,6 @@ def render(msg):
 with st.sidebar:
     st.header("SafeStay Seattle")
     st.button("New conversation", on_click=reset_conversation)
-    st.subheader("Save for t5_transcripts.md")
     label = st.text_input("Label", value="Hotel request")
     if st.button("Save this conversation") and st.session_state.messages:
         path = ta.save_transcript(st.session_state.messages, label)
@@ -115,11 +114,12 @@ with st.sidebar:
         st.warning("MOCK DATA for: " + ", ".join(ds.MOCK_SOURCES))
     
     # debug
-    st.header("DEV - DEBUG")
+    # st.header("DEV - DEBUG")
+    # st.subheader("Save for t5_transcripts.md")
     st.subheader("Trip details collected")
     st.json(st.session_state.trip_state["details"])
-    st.caption("GROQ_API_KEY: " + ("configured" if os.getenv("GROQ_API_KEY") else "MISSING"))
-    st.caption(f"Outputs folder: {OUTPUTS_DIR}")
+    # st.caption("GROQ_API_KEY: " + ("configured" if os.getenv("GROQ_API_KEY") else "MISSING"))
+    # st.caption(f"Outputs folder: {OUTPUTS_DIR}")
 
 CHAT_HINT = "e.g. 3 nights from July 10, 2027, 2 guests, $180 a night, museums"
 has_reply = any(m["role"] == "assistant" for m in st.session_state.messages)

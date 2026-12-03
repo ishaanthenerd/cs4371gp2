@@ -1,0 +1,41 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d112412",
+    "chk_in": "2027-08-06",
+    "chk_out": "2027-08-09",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-02T19:39:21.655191+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-08-06",
+      "chk_out": "2027-08-09",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 330,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 348,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 326,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796240358005
+  }
+}

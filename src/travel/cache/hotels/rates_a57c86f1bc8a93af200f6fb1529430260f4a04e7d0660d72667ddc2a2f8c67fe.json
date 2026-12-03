@@ -1,0 +1,41 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d23869561",
+    "chk_in": "2027-07-09",
+    "chk_out": "2027-07-12",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-03T00:15:14.987853+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-07-09",
+      "chk_out": "2027-07-12",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "Marriott1",
+          "name": "TributePortfolio",
+          "rate": 268,
+          "tax": null
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 292,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 262,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796256910917
+  }
+}

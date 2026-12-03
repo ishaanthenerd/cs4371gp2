@@ -1,0 +1,41 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d23869561",
+    "chk_in": "2027-08-06",
+    "chk_out": "2027-08-09",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-02T19:39:26.263944+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-08-06",
+      "chk_out": "2027-08-09",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "Marriott1",
+          "name": "TributePortfolio",
+          "rate": 262,
+          "tax": null
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 287,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 287,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796240362612
+  }
+}
