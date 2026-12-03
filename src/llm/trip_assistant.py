@@ -320,8 +320,8 @@ def _gather(intents, d):
         tables["top_neighborhoods"] = ds.get_neighborhoods(month, outlook, in_budget, budget) \
             .head(5).reset_index(drop=True)
         sources.append(SRC_OSM)
-    if ds.IS_MOCK:
-        sources.insert(0, "MOCK DATA in use for: " + ", ".join(ds.MOCK_SOURCES)
+    if ds.mock_report():
+        sources.insert(0, "MOCK DATA in use for: " + "; ".join(ds.mock_report())
                        + ". Numbers are invented for development.")
     return tables, notes, list(dict.fromkeys(sources))
 

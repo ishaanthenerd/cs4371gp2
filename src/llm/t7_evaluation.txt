@@ -149,60 +149,59 @@ Behavior: Answer
 
 Test 1 (cache)
 --------------
-Stats: 
-JSON: 
-Behavior: 
+Stats: 9.88 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-03-12","nights":2,"guests":2,"max_price_per_night":150,"month":3}
+Behavior: Answer
 
 Test 2 (cache)
 --------------
-Stats: 
-JSON: 
-Behavior: 
+Stats: 7.82 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-07-16","nights":3,"guests":2,"max_price_per_night":200,"month":7}
+Behavior: Answer
 
 Test 3 (cache)
 --------------
-Stats: 
-JSON: 
-Behavior: 
+JSON: {"city":"Seattle","check_in":"2027-08-06","nights":3,"guests":2,"month":8}
+Behavior: Follow-up (incorrect)
 
 Test 4 (cache)
 --------------
-Stats: 
-JSON: 
-Behavior: 
+Stats: 11.48 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-07-10","nights":3,"guests":2,"max_price_per_night":180,"month":7,"preferences":["museums"]}
+Behavior: Answer
 
 Test 8 (cache)
 --------------
-Stats: 
-JSON: 
-Behavior: 
+Stats: 5.69 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","nights":3,"check_in":"2027-08-14","guests":2,"max_price_per_night":160,"month":8}
+Behavior: Answer
 
 Test 12 (cache)
 ---------------
-Stats: 
-JSON: 
-Behavior: 
+Stats: 12.78 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","month":7}
+Behavior: Answer
 
 Test 13 (cache)
 ---------------
-Stats: 
-JSON: 
-Behavior: 
+Stats: 15.26 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","month":1,"preferences":["parks","viewpoints"]}
+Behavior: Answer
 
 Test 14 (cache)
 ---------------
-Stats: 
-JSON: 
-Behavior: 
+Stats: 19.75 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","max_price_per_night":200,"month":7,"preferences":["museums","parks"]}
+Behavior: Answer
 
 Test 19 (cache)
 ---------------
-Stats: 
-JSON: 
-Behavior: 
+Stats: 6.4 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-07-09","nights":3,"guests":2,"max_price_per_night":180,"month":7}
+Behavior: Answer
 
 Test 20 (cache)
 ---------------
-Stats: 
-JSON: 
-Behavior: 
+Stats: 9.16 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-09-05","nights":4,"guests":2,"max_price_per_night":200,"month":9,"preferences":["parks","museums"]}
+Behavior: Answer

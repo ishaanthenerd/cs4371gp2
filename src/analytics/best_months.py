@@ -37,7 +37,7 @@ def get_monthly_temperatures():
     df = df.dropna(subset=["AvgTemperature"])
     df = df[df["AvgTemperature"] != -99]
 
-    print("Valid Seattle temperature records:", len(df))
+    # print("Valid Seattle temperature records:", len(df))
 
     monthly = (
         df.groupby("Month")["AvgTemperature"]

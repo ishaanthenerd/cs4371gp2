@@ -32,23 +32,20 @@ functions differ, fix the alias maps / wrappers in THIS file and nothing else ch
 |      |                                                 | hotels_in_budget, median_price, score, rank|
 +------+-------------------------------------------------+--------------------------------------------+
 `outlook` (T2's return value) is passed through untouched to the T8 functions.
-If a function can't be imported, mock_services.py is used for that source and the app
-shows a MOCK DATA warning (see SOURCE_STATUS). Set SAFESTAY_USE_MOCK=1 to force mocks.
+Functions are imported lazily, on first use. If one can't be imported, mock_services.py is used
+for that source and the app shows a MOCK DATA warning (see mock_report()). Set
+SAFESTAY_USE_MOCK=1 to force mocks.
 """
+import copy
+import functools
 import importlib
 import os
+import time
 from datetime import date, datetime, timedelta, timezone
-import sys
-from pathlib import Path
 
 import pandas as pd
 
 import mock_services as _mock
-
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-
-if str(PROJECT_ROOT) not in sys.path:
-    sys.path.insert(0, str(PROJECT_ROOT))
 
 MAX_DAYS_AHEAD = 335      # Task 4: prices exist only for about 11 months ahead
 NO_BUDGET = 10_000        # used when the user gave no budget (so nothing is filtered out)
@@ -59,42 +56,72 @@ GUEST_PRICING_NOTE = ("Prices come from Xotelo and are quoted per room for the d
 
 # ----------------------------------------------------------------- importing
 _SPEC = {   # key: (function name, [module candidates], mock function)
-    "t2": ("get_monthly_outlook", ["src.analytics.neighborhood_outlook"], _mock.get_monthly_outlook),
-    "t6": ("get_best_months", ["src.analytics.best_months"], _mock.get_best_months),
-    "t4_search": ("search_hotels", ["src.travel.hotel_search"], _mock.search_hotels),
-    "t4_nearby": ("get_nearby_hotels", ["src.travel.hotel_search", "src.travel.geospatial"],
+    "t2": ("get_monthly_outlook", ["analytics.neighborhood_outlook"], _mock.get_monthly_outlook),
+    "t6": ("get_best_months", ["analytics.best_months"], _mock.get_best_months),
+    "t4_search": ("search_hotels", ["travel.hotel_search"], _mock.search_hotels),
+    "t4_nearby": ("get_nearby_hotels", ["travel.hotel_search", "travel.geospatial"],
                   _mock.get_nearby_hotels),
-    "t8_attractions": ("rank_attractions", ["src.travel.recommendations"], _mock.rank_attractions),
-    "t8_neighborhoods": ("rank_neighborhoods", ["src.travel.recommendations"],
+    "t8_attractions": ("rank_attractions", ["travel.recommendations"], _mock.rank_attractions),
+    "t8_neighborhoods": ("rank_neighborhoods", ["travel.recommendations"],
                          _mock.rank_neighborhoods),
 }
 _fn, SOURCE_STATUS = {}, {}
-for _key, (_name, _modules, _mock_fn) in _SPEC.items():
-    _fn[_key], SOURCE_STATUS[_key] = _mock_fn, "mock (forced by SAFESTAY_USE_MOCK)"
-    if os.getenv("SAFESTAY_USE_MOCK") == "1":
-        continue
-    _errors = []
-    for _mod in _modules:
-        try:
-            _found = getattr(importlib.import_module(_mod, package=__package__), _name, None)
-        except Exception as _exc:                       # missing module or error inside it
-            _errors.append(f"{_mod}: {type(_exc).__name__}: {_exc}")
-            continue
-        if _found is not None:
-            _fn[_key], SOURCE_STATUS[_key] = _found, "real"
-            break
-        _errors.append(f"{_mod} has no {_name}")
-    else:
-        SOURCE_STATUS[_key] = "mock (" + "; ".join(_errors) + ")"
 
-MOCK_SOURCES = [k for k, v in SOURCE_STATUS.items() if v != "real"]
-IS_MOCK = bool(MOCK_SOURCES)
+
+def _resolve(key):
+    """Import a task's real function the first time it is needed (NOT when app.py loads), so a
+    heavy import in analytics/ or travel/ (e.g. PySpark) can't delay the first page render."""
+    if key in _fn:
+        return _fn[key]
+    name, modules, mock_fn = _SPEC[key]
+    fn, status = mock_fn, "mock (forced by SAFESTAY_USE_MOCK)"
+    if os.getenv("SAFESTAY_USE_MOCK") != "1":
+        errors = []
+        for mod in modules:
+            try:
+                found = getattr(importlib.import_module(mod), name, None)
+            except Exception as exc:                    # missing module or error inside it
+                errors.append(f"{mod}: {type(exc).__name__}: {exc}")
+                continue
+            if found is not None:
+                fn, status = found, "real"
+                break
+            errors.append(f"{mod} has no {name}")
+        else:
+            status = "mock (" + "; ".join(errors) + ")"
+    _fn[key], SOURCE_STATUS[key] = fn, status
+    return fn
+
+
+def mock_report() -> list:
+    """Lines like 't2: mock (reason)' for sources already resolved to MOCK (empty if all real)."""
+    return [f"{k}: {v}" for k, v in SOURCE_STATUS.items() if v != "real"]
+
+
+# ------------------------------------------------------------------ memoizing
+def _memo(ttl_s=None):
+    """Remember results per arguments (so Streamlit reruns and repeat chat requests don't redo
+    slow Task 2/4/6 work, e.g. starting Spark). Returns copies so callers can't alter the cache."""
+    def deco(fn):
+        store = {}
+
+        @functools.wraps(fn)
+        def wrapper(*args):
+            hit = store.get(args)
+            if hit and (ttl_s is None or time.time() - hit[0] < ttl_s):
+                return copy.deepcopy(hit[1])
+            value = fn(*args)
+            store[args] = (time.time(), value)
+            return copy.deepcopy(value)
+        wrapper.cache_clear = store.clear
+        return wrapper
+    return deco
 
 # ------------------------------------------------------------ normalisation
 _ALIASES = {
     "outlook": {"monthly_average": "monthly_avg", "avg_incidents": "monthly_avg",
                 "city_share": "city_share_pct", "persons": "persons_avg",
-                "property": "property_avg", "neighbourhood": "neighborhood", "avg_persons_incidents": "persons_avg", "avg_property_incidents": "property_avg"},
+                "property": "property_avg", "neighbourhood": "neighborhood"},
     "hotels": {"hotel_key": "hotel_id", "hotel": "name", "hotel_name": "name", "lat": "latitude",
                "lon": "longitude", "lng": "longitude", "price_per_night": "nightly_price",
                "cheapest_nightly_price": "nightly_price", "total": "total_price",
@@ -125,9 +152,10 @@ OUTLOOK_COLS = ["neighborhood", "monthly_avg", "city_share_pct", "seasonal_ratio
                 "persons_avg", "property_avg"]
 
 
+@_memo()
 def get_outlook(month: int):
     """T2 result, passed through untouched (T8 functions expect it as-is)."""
-    return _fn["t2"](month)
+    return _resolve("t2")(month)
 
 
 def outlook_lists(outlook) -> dict:
@@ -153,8 +181,9 @@ def outlook_lists(outlook) -> dict:
 
 
 # ------------------------------------------------------------------ Task 4
+@_memo(ttl_s=900)   # live prices: re-query after 15 minutes
 def get_hotels(check_in: str, nights: int, guests: int, budget) -> pd.DataFrame:
-    df = _rename(_fn["t4_search"](check_in, nights, guests, budget), "hotels")
+    df = _rename(_resolve("t4_search")(check_in, nights, guests, budget), "hotels")
     if "hotel_id" not in df:
         df["hotel_id"] = df["name"]
     if "price_source" not in df:
@@ -189,7 +218,7 @@ def price_info(hotels: pd.DataFrame) -> dict:
 
 
 def get_nearby(hotel_id, hotels, radius_km: float = 2.0) -> pd.DataFrame:
-    return _rename(_fn["t4_nearby"](hotel_id, hotels, radius_km), "nearby")
+    return _rename(_resolve("t4_nearby")(hotel_id, hotels, radius_km), "nearby")
 
 
 def representative_stay(month: int):
@@ -204,8 +233,9 @@ def representative_stay(month: int):
 
 
 # ------------------------------------------------------------------ Task 6
+@_memo()
 def get_best_months_df() -> pd.DataFrame:
-    df = _rename(_fn["t6"](), "months")
+    df = _rename(_resolve("t6")(), "months")
     if "rank" not in df:
         df["rank"] = df["score"].rank(ascending=False, method="first").astype(int)
     import calendar
@@ -215,8 +245,8 @@ def get_best_months_df() -> pd.DataFrame:
 
 # ------------------------------------------------------------------ Task 8
 def get_attractions(month, outlook, hotels) -> pd.DataFrame:
-    return _rename(_fn["t8_attractions"](month, outlook, hotels), "places")
+    return _rename(_resolve("t8_attractions")(month, outlook, hotels), "places")
 
 
 def get_neighborhoods(month, outlook, hotels, budget) -> pd.DataFrame:
-    return _rename(_fn["t8_neighborhoods"](month, outlook, hotels, budget), "hoods")
+    return _rename(_resolve("t8_neighborhoods")(month, outlook, hotels, budget), "hoods")
