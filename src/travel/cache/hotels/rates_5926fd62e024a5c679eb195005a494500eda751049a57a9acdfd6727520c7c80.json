@@ -1,0 +1,41 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d100562",
+    "chk_in": "2027-08-14",
+    "chk_out": "2027-08-17",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-02T23:38:27.401854+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-08-14",
+      "chk_out": "2027-08-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "Marriott1",
+          "name": "Sheraton.com",
+          "rate": 293,
+          "tax": null
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 287,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 283,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796254703654
+  }
+}

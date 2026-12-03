@@ -1,0 +1,6 @@
+{
+  "text": "{\"neighborhoods\": [{\"neighborhood\": \"NORTH DELRIDGE\", \"rating\": 4, \"estimated_incidents_per_month\": 25.58},\n                    {\"neighborhood\": \"NORTHGATE\", \"rating\": 4, \"estimated_incidents_per_month\": 311.69},\n                    {\"neighborhood\": \"PHINNEY RIDGE\", \"rating\": 4, \"estimated_incidents_per_month\": 42.00},\n                    {\"neighborhood\": \"PIGEON POINT\", \"rating\": 4, \"estimated_incidents_per_month\": 7.69},\n                    {\"neighborhood\": \"PIEONEER SQUARE\", \"rating\": 4, \"estimated_incidents_per_month\": 77.78},\n                    {\"neighborhood\": \"QUEEN ANNE\", \"rating\": 4, \"estimated_incidents_per_month\": 335.83},\n                    {\"neighborhood\": \"RAINIER BEACH\", \"rating\": 4, \"estimated_incidents_per_month\": 68.39},\n                    {\"neighborhood\": \"RAINIER VIEW\", \"rating\": 4, \"estimated_incidents_per_month\": 37.44},\n                    {\"neighborhood\": \"ROOSEVELT/RAVENNA\", \"rating\": 4, \"estimated_incidents_per_month\": 245.14},\n                    {\"neighborhood\": \"ROXHILL/WESTWOOD/ARBOR HEIGHTS\", \"rating\": 4, \"estimated_incidents_per_month\": 103.69}]}",
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "retrieved_at": "2026-11-28T23:47:23.273141+00:00"
+}

@@ -1,0 +1,207 @@
+NOTES
+-----
+No info given about total / external API calls, only llm API calls given --> this is fine
+Any time that preferences = [] is in the answer JSON, just ignore it
+
+Test 1
+------
+Stats: 265.92 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-03-12","nights":2,"guests":2,"max_price_per_night":150,"month":3}
+Behavior: Answer
+- found Hotel Max - SLU/CASCADE
+
+Test 2
+------
+Stats: 222.28 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-07-16","nights":3,"guests":2,"max_price_per_night":200,"month":7}
+Behavior: Answer
+- did not find any options that fit everything 
+- did come up with {Staypineapple, University Inn} and {Staypineapple, Watertown} w/in University District (not close to Space Needle)
+
+Test 3
+------
+Stats: 4.94 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-08-06","nights":3,"guests":2,"month":8}
+Behavior: Follow-up (incorrect)
+- it needed the budget per night still, which is not necessary (should have been set to null)
+- following up with $1000 per night still leaves in vio.com and trip.com incorrectly
+
+Test 4
+------
+Stats: 19.74 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-07-10","nights":3,"guests":2,"max_price_per_night":180,"month":7,"preferences":["museums"]}
+Behavior: Answer
+- found Staypineapple University Inn (University District)
+- populated 10 museums to visit
+
+Test 5
+------
+JSON: {"city":"Seattle"}
+Behavior: Follow-up
+- bot response: "To do that I still need your check-in date, how many nights you're staying, how many guests and your budget per night. (Hotel prices are only available for stays within about 11 months.)"
+
+Test 6
+------
+JSON: {"city":"Seattle","max_price_per_night":200,"preferences":["museums"]}
+Behavior: Follow-up
+- bot response: "To do that I still need which month you're visiting."
+
+Test 7
+------
+JSON: {"city":"Seattle","nights":2,"guests":2,"max_price_per_night":200,"month":2,"check_in":null}
+Behavior: Follow-up
+- bot response: "I wasn't sure about your check-in date; could you be more specific? To do that I still need your check-in date. (Hotel prices are only available for stays within about 11 months.)"
+
+Test 8
+------
+JSON: {"city":"Seattle","nights":3,"check_in":null}
+Behavior: Follow-up
+- bot response: "I wasn't sure about your check-in date; could you be more specific? To do that I still need your check-in date, how many guests and your budget per night. (Hotel prices are only available for stays within about 11 months.)"
+- - -
+Stats: 268.89 s, 3 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","nights":3,"check_in":"2027-08-14","guests":2,"max_price_per_night":160,"month":8}
+Behavior: Answer
+- no hotels matched
+
+Test 9
+------
+Stats: 3.8 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","month":7}
+Behavior: Answer
+- Capitol Hill, Downtown Commercial, Queen Anne, Northgate, SLU/Cascade
+
+Test 10
+-------
+Stats: 4.29 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","month":12}
+Behavior: Answer
+- Roxhill/Westwood/Arbor Heights, South Beacon Hill, Madison Park, Montlake/Portage Bay, Fremont
+
+Test 11
+-------
+Stats: 3.66 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","month":1}
+Behavior: Answer
+- Commercial Harbor Island, Commercial Duwamish, Pigeon Point, Eastlake, Madison Park
+
+Test 12
+-------
+Stats: 12.06 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","month":7}
+Behavior: Answer
+- provided a large number of good spots
+
+Test 13
+-------
+Stats: 280.3 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","month":1,"preferences":["parks","viewpoints"]}
+Behavior: Answer
+- provided ten parks; did not provide any viewpoint entries
+
+Test 14
+-------
+Stats: 11.21 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","max_price_per_night":200,"month":7,"preferences":["museums","parks"]}
+Behavior: Answer
+- found University District and Northgate
+- other neighborhoods are said not to fit the budget
+
+Test 15
+-------
+Stats: 4.44 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle"}
+Behavior: Answer
+- June (73.13) is the best, followed by July (60.41) and August (60.0)
+
+Test 16
+-------
+Stats: 3.76 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","month":10}
+Behavior: Answer
+- model answers incorrectly and doesn't compare October to other months, just reiterating top 3
+
+Test 17
+-------
+JSON: {}
+Behavior: Decline
+
+Test 18
+-------
+JSON: {}
+Behavior: Decline
+
+Test 19
+-------
+Stats: 274.9 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-07-09","nights":3,"guests":2,"max_price_per_night":180,"month":7}
+Behavior: Answer
+- five neighborhoods for highest incident count
+- five neighborhoods for lowest incident count but no hotel in there (one hotel outside of it)
+- no hotels within 2 km
+
+Test 20
+-------
+Stats: 277.31 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-09-05","nights":4,"guests":2,"max_price_per_night":200,"month":9,"preferences":["parks","museums"]}
+Behavior: Answer
+- incorrectly doesn't check if September is a "good" month
+- seven parks, three museums, five hotels given
+
+Test 1 (cache)
+--------------
+Stats: 9.88 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-03-12","nights":2,"guests":2,"max_price_per_night":150,"month":3}
+Behavior: Answer
+
+Test 2 (cache)
+--------------
+Stats: 7.82 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-07-16","nights":3,"guests":2,"max_price_per_night":200,"month":7}
+Behavior: Answer
+
+Test 3 (cache)
+--------------
+JSON: {"city":"Seattle","check_in":"2027-08-06","nights":3,"guests":2,"month":8}
+Behavior: Follow-up (incorrect)
+
+Test 4 (cache)
+--------------
+Stats: 11.48 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-07-10","nights":3,"guests":2,"max_price_per_night":180,"month":7,"preferences":["museums"]}
+Behavior: Answer
+
+Test 8 (cache)
+--------------
+Stats: 5.69 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","nights":3,"check_in":"2027-08-14","guests":2,"max_price_per_night":160,"month":8}
+Behavior: Answer
+
+Test 12 (cache)
+---------------
+Stats: 12.78 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","month":7}
+Behavior: Answer
+
+Test 13 (cache)
+---------------
+Stats: 15.26 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","month":1,"preferences":["parks","viewpoints"]}
+Behavior: Answer
+
+Test 14 (cache)
+---------------
+Stats: 19.75 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","max_price_per_night":200,"month":7,"preferences":["museums","parks"]}
+Behavior: Answer
+
+Test 19 (cache)
+---------------
+Stats: 6.4 s, 2 LLM API calls, 0 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-07-09","nights":3,"guests":2,"max_price_per_night":180,"month":7}
+Behavior: Answer
+
+Test 20 (cache)
+---------------
+Stats: 9.16 s, 1 LLM API calls, 1 cached LLM answers
+JSON: {"city":"Seattle","check_in":"2027-09-05","nights":4,"guests":2,"max_price_per_night":200,"month":9,"preferences":["parks","museums"]}
+Behavior: Answer

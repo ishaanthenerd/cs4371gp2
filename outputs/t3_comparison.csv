@@ -1,0 +1,234 @@
+experiment,provider,model,with_data,neighborhood,actual_monthly_avg,llm_rating,llm_estimate,pct_error,in_real_top5,in_llm_top5,status
+exp1,groq,openai/gpt-oss-120b,False,ALASKA JUNCTION,107.17,2.0,12.0,88.8,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,ALKI,33.83,3.0,25.0,26.11,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,BALLARD NORTH,103.47,3.0,30.0,71.01,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,BALLARD SOUTH,224.89,3.0,28.0,87.55,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,BELLTOWN,139.69,3.0,22.0,84.25,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,BITTERLAKE,130.56,2.0,15.0,88.51,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,BRIGHTON/DUNLAP,74.58,4.0,55.0,26.26,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,CAPITOL HILL,384.44,5.0,90.0,76.59,True,True,ok
+exp1,groq,openai/gpt-oss-120b,False,CENTRAL AREA/SQUIRE PARK,163.56,4.0,60.0,63.32,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,CHINATOWN/INTERNATIONAL DISTRICT,178.64,4.0,65.0,63.61,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,CLAREMONT/RAINIER VISTA,40.36,2.0,14.0,65.31,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,COLUMBIA CITY,38.47,2.0,12.0,68.81,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,COMMERCIAL DUWAMISH,5.56,3.0,20.0,260.0,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,COMMERCIAL HARBOR ISLAND,3.33,3.0,18.0,440.0,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,DOWNTOWN COMMERCIAL,355.28,5.0,110.0,69.04,True,True,ok
+exp1,groq,openai/gpt-oss-120b,False,EASTLAKE - EAST,10.94,2.0,13.0,18.78,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,EASTLAKE - WEST,45.42,2.0,13.0,71.38,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,FAUNTLEROY SW,21.08,2.0,10.0,52.57,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,FIRST HILL,205.72,2.0,9.0,95.63,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,FREMONT,113.78,3.0,35.0,69.24,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,GENESEE,22.08,2.0,11.0,50.19,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,GEORGETOWN,92.75,2.0,9.0,90.3,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,GREENWOOD,115.31,3.0,30.0,73.98,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,HIGH POINT,48.58,2.0,8.0,83.53,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,HIGHLAND PARK,64.42,2.0,7.0,89.13,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,HILLMAN CITY,25.5,2.0,9.0,64.71,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,JUDKINS PARK/NORTH BEACON HILL,76.06,2.0,10.0,86.85,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,LAKECITY,152.92,2.0,12.0,92.15,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,LAKEWOOD/SEWARD PARK,27.5,2.0,10.0,63.64,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,MADISON PARK,20.78,2.0,8.0,61.5,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,MADRONA/LESCHI,92.31,2.0,9.0,90.25,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,MAGNOLIA,92.56,1.0,5.0,94.6,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,MID BEACON HILL,56.64,2.0,9.0,84.11,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,MILLER PARK,44.72,2.0,8.0,82.11,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,MONTLAKE/PORTAGE BAY,40.78,3.0,25.0,38.69,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,MORGAN,55.19,2.0,7.0,87.32,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,MOUNT BAKER,105.58,2.0,6.0,94.32,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,NEW HOLLY,40.67,2.0,9.0,77.87,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,NORTH ADMIRAL,62.03,2.0,8.0,87.1,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,NORTH BEACON HILL,127.08,2.0,9.0,92.92,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,NORTH DELRIDGE,46.97,3.0,30.0,36.13,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,NORTHGATE,311.69,2.0,10.0,96.79,True,False,ok
+exp1,groq,openai/gpt-oss-120b,False,PHINNEY RIDGE,42.0,2.0,12.0,71.43,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,PIGEON POINT,7.69,2.0,9.0,16.97,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,PIONEER SQUARE,77.78,4.0,70.0,10.0,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,QUEEN ANNE,335.83,1.0,6.0,98.21,True,False,ok
+exp1,groq,openai/gpt-oss-120b,False,RAINIER BEACH,68.39,2.0,8.0,88.3,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,RAINIER VIEW,37.44,2.0,7.0,81.31,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,ROOSEVELT/RAVENNA,245.14,2.0,10.0,95.92,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,ROXHILL/WESTWOOD/ARBOR HEIGHTS,103.69,2.0,9.0,91.32,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,SANDPOINT,142.39,2.0,8.0,94.38,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,SLU/CASCADE,272.31,4.0,75.0,72.46,True,True,ok
+exp1,groq,openai/gpt-oss-120b,False,SODO,129.33,5.0,95.0,26.55,False,True,ok
+exp1,groq,openai/gpt-oss-120b,False,SOUTH BEACON HILL,20.89,2.0,9.0,56.91,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,SOUTH DELRIDGE,25.58,4.0,60.0,134.53,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,SOUTH PARK,39.92,2.0,8.0,79.96,False,False,ok
+exp1,groq,openai/gpt-oss-120b,False,UNIVERSITY,259.67,4.0,80.0,69.19,False,True,ok
+exp1,groq,openai/gpt-oss-120b,False,WALLINGFORD,106.58,2.0,12.0,88.74,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,ALASKA JUNCTION,107.17,3.0,1.0,99.07,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,ALKI,33.83,2.0,1.0,97.04,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,BALLARD NORTH,103.47,4.0,2.0,98.07,False,True,ok
+exp2,ollama,qwen2.5:1.5b,False,BALLARD SOUTH,224.89,3.0,1.0,99.56,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,BELLTOWN,139.69,4.0,2.0,98.57,False,True,ok
+exp2,ollama,qwen2.5:1.5b,False,BITTERLAKE,130.56,2.0,1.0,99.23,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,BRIGHTON/DUNLAP,74.58,3.0,1.0,98.66,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,CAPITOL HILL,384.44,4.0,2.0,99.48,True,False,ok
+exp2,ollama,qwen2.5:1.5b,False,CENTRAL AREA/SQUIRE PARK,163.56,3.0,1.0,99.39,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,CHINATOWN/INTERNATIONAL DISTRICT,178.64,4.0,2.0,98.88,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,CLAREMONT/RAINIER VISTA,40.36,3.0,10.0,75.22,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,COLUMBIA CITY,38.47,4.0,15.0,61.01,False,True,ok
+exp2,ollama,qwen2.5:1.5b,False,COMMERCIAL DUWAMISH,5.56,2.0,5.0,10.0,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,COMMERCIAL HARBOR ISLAND,3.33,2.0,5.0,50.0,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,DOWNTOWN COMMERCIAL,355.28,3.0,10.0,97.19,True,False,ok
+exp2,ollama,qwen2.5:1.5b,False,EASTLAKE - EAST,10.94,3.0,10.0,8.63,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,EASTLAKE - WEST,45.42,3.0,10.0,77.98,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,FAUNTLEROY SW,21.08,3.0,10.0,52.57,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,FIRST HILL,205.72,4.0,15.0,92.71,False,True,ok
+exp2,ollama,qwen2.5:1.5b,False,FREMONT,113.78,5.0,20.0,82.42,False,True,ok
+exp2,ollama,qwen2.5:1.5b,False,GENESEE,22.08,3.0,1.0,95.47,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,GEORGETOWN,92.75,3.0,1.0,98.92,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,GREENWOOD,115.31,3.0,1.0,99.13,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,HIGH POINT,48.58,3.0,1.0,97.94,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,HIGHLAND PARK,64.42,3.0,1.0,98.45,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,HILLMAN CITY,25.5,3.0,1.0,96.08,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,JUDKINS PARK/NORTH BEACON HILL,76.06,3.0,1.0,98.69,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,LAKECITY,152.92,3.0,1.0,99.35,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,LAKEWOOD/SEWARD PARK,27.5,3.0,1.0,96.36,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,MADISON PARK,20.78,3.0,1.0,95.19,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,MADRONA/LESCHI,92.31,3.0,1.0,98.92,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,MAGNOLIA,92.56,3.0,1.0,98.92,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,MID BEACON HILL,56.64,3.0,1.0,98.23,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,MILLER PARK,44.72,3.0,1.0,97.76,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,MONTLAKE/PORTAGE BAY,40.78,3.0,1.0,97.55,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,MORGAN,55.19,3.0,1.0,98.19,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,MOUNT BAKER,105.58,3.0,1.0,99.05,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,NEW HOLLY,40.67,3.0,1.0,97.54,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,NORTH ADMIRAL,62.03,3.0,1.0,98.39,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,NORTH BEACON HILL,127.08,3.0,1.0,99.21,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,NORTH DELRIDGE,46.97,3.0,9.0,80.84,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,NORTHGATE,311.69,3.0,1.0,99.68,True,False,ok
+exp2,ollama,qwen2.5:1.5b,False,PHINNEY RIDGE,42.0,3.0,1.0,97.62,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,PIGEON POINT,7.69,3.0,1.0,87.0,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,PIONEER SQUARE,77.78,3.0,1.0,98.71,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,QUEEN ANNE,335.83,3.0,1.0,99.7,True,False,ok
+exp2,ollama,qwen2.5:1.5b,False,RAINIER BEACH,68.39,3.0,1.0,98.54,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,RAINIER VIEW,37.44,3.0,1.0,97.33,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,ROOSEVELT/RAVENNA,245.14,3.0,1.0,99.59,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,ROXHILL/WESTWOOD/ARBOR HEIGHTS,103.69,3.0,1.0,99.04,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,SANDPOINT,142.39,2.0,6.0,95.79,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,SLU/CASCADE,272.31,3.0,1.0,99.63,True,False,ok
+exp2,ollama,qwen2.5:1.5b,False,SODO,129.33,3.0,1.0,99.23,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,SOUTH BEACON HILL,20.89,3.0,1.0,95.21,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,SOUTH DELRIDGE,25.58,3.0,1.0,96.09,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,SOUTH PARK,39.92,3.0,1.0,97.49,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,UNIVERSITY,259.67,3.0,1.0,99.61,False,False,ok
+exp2,ollama,qwen2.5:1.5b,False,WALLINGFORD,106.58,3.0,1.0,99.06,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,ALASKA JUNCTION,107.17,4.0,107.17,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,ALKI,33.83,1.0,33.83,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,BALLARD NORTH,103.47,3.0,103.47,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,BALLARD SOUTH,224.89,5.0,224.89,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,BELLTOWN,139.69,4.0,139.69,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,BITTERLAKE,130.56,4.0,130.56,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,BRIGHTON/DUNLAP,74.58,3.0,74.58,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,CAPITOL HILL,384.44,5.0,384.44,0.0,True,True,ok
+exp3,groq,openai/gpt-oss-120b,True,CENTRAL AREA/SQUIRE PARK,163.56,4.0,163.56,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,CHINATOWN/INTERNATIONAL DISTRICT,178.64,5.0,178.64,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,CLAREMONT/RAINIER VISTA,40.36,2.0,40.36,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,COLUMBIA CITY,38.47,2.0,38.47,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,COMMERCIAL DUWAMISH,5.56,1.0,5.56,0.08,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,COMMERCIAL HARBOR ISLAND,3.33,1.0,3.33,0.1,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,DOWNTOWN COMMERCIAL,355.28,5.0,355.28,0.0,True,True,ok
+exp3,groq,openai/gpt-oss-120b,True,EASTLAKE - EAST,10.94,1.0,10.94,0.04,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,EASTLAKE - WEST,45.42,2.0,45.42,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,FAUNTLEROY SW,21.08,1.0,21.08,0.02,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,FIRST HILL,205.72,5.0,205.72,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,FREMONT,113.78,4.0,113.78,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,GENESEE,22.08,1.0,22.08,0.02,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,GEORGETOWN,92.75,3.0,92.75,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,GREENWOOD,115.31,4.0,115.31,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,HIGH POINT,48.58,2.0,48.58,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,HIGHLAND PARK,64.42,3.0,64.42,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,HILLMAN CITY,25.5,1.0,25.5,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,JUDKINS PARK/NORTH BEACON HILL,76.06,3.0,76.06,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,LAKECITY,152.92,4.0,152.92,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,LAKEWOOD/SEWARD PARK,27.5,1.0,27.5,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,MADISON PARK,20.78,1.0,20.78,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,MADRONA/LESCHI,92.31,3.0,92.31,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,MAGNOLIA,92.56,3.0,92.56,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,MID BEACON HILL,56.64,3.0,56.64,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,MILLER PARK,44.72,2.0,44.72,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,MONTLAKE/PORTAGE BAY,40.78,2.0,40.78,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,MORGAN,55.19,2.0,55.19,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,MOUNT BAKER,105.58,4.0,105.58,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,NEW HOLLY,40.67,2.0,40.67,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,NORTH ADMIRAL,62.03,3.0,62.03,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,NORTH BEACON HILL,127.08,4.0,127.08,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,NORTH DELRIDGE,46.97,2.0,46.97,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,NORTHGATE,311.69,5.0,311.69,0.0,True,True,ok
+exp3,groq,openai/gpt-oss-120b,True,PHINNEY RIDGE,42.0,2.0,42.0,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,PIGEON POINT,7.69,1.0,7.69,0.06,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,PIONEER SQUARE,77.78,3.0,77.78,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,QUEEN ANNE,335.83,5.0,335.83,0.0,True,True,ok
+exp3,groq,openai/gpt-oss-120b,True,RAINIER BEACH,68.39,3.0,68.39,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,RAINIER VIEW,37.44,2.0,37.44,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,ROOSEVELT/RAVENNA,245.14,5.0,245.14,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,ROXHILL/WESTWOOD/ARBOR HEIGHTS,103.69,3.0,103.69,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,SANDPOINT,142.39,4.0,142.39,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,SLU/CASCADE,272.31,5.0,272.31,0.0,True,True,ok
+exp3,groq,openai/gpt-oss-120b,True,SODO,129.33,4.0,129.33,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,SOUTH BEACON HILL,20.89,1.0,20.89,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,SOUTH DELRIDGE,25.58,1.0,25.58,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,SOUTH PARK,39.92,2.0,39.92,0.01,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,UNIVERSITY,259.67,5.0,259.67,0.0,False,False,ok
+exp3,groq,openai/gpt-oss-120b,True,WALLINGFORD,106.58,4.0,106.58,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,ALASKA JUNCTION,107.17,5.0,107.17,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,ALKI,33.83,5.0,33.83,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,BALLARD NORTH,103.47,5.0,103.47,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,BALLARD SOUTH,224.89,5.0,224.89,0.0,False,True,ok
+exp4,ollama,qwen2.5:1.5b,True,BELLTOWN,139.69,5.0,139.69,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,BITTERLAKE,130.56,5.0,130.56,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,BRIGHTON/DUNLAP,74.58,5.0,74.58,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,CAPITOL HILL,384.44,5.0,384.44,0.0,True,True,ok
+exp4,ollama,qwen2.5:1.5b,True,CENTRAL AREA/SQUIRE PARK,163.56,5.0,163.56,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,CHINATOWN/INTERNATIONAL DISTRICT,178.64,5.0,178.64,0.0,False,True,ok
+exp4,ollama,qwen2.5:1.5b,True,CLAREMONT/RAINIER VISTA,40.36,4.0,40.36,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,COLUMBIA CITY,38.47,4.0,38.47,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,COMMERCIAL DUWAMISH,5.56,4.0,5.56,0.08,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,COMMERCIAL HARBOR ISLAND,3.33,4.0,3.33,0.1,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,DOWNTOWN COMMERCIAL,355.28,4.0,355.28,0.0,True,False,ok
+exp4,ollama,qwen2.5:1.5b,True,EASTLAKE - EAST,10.94,4.0,10.94,0.04,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,EASTLAKE - WEST,45.42,4.0,45.42,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,FAUNTLEROY SW,21.08,4.0,21.08,0.02,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,FIRST HILL,205.72,4.0,205.72,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,FREMONT,113.78,4.0,113.78,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,GENESEE,22.08,4.0,22.08,0.02,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,GEORGETOWN,92.75,4.0,92.75,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,GREENWOOD,115.31,5.0,115.31,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,HIGH POINT,48.58,5.0,48.58,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,HIGHLAND PARK,64.42,5.0,64.42,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,HILLMAN CITY,25.5,4.0,25.5,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,JUDKINS PARK/NORTH BEACON HILL,76.06,4.0,76.06,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,LAKECITY,152.92,4.0,152.92,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,LAKEWOOD/SEWARD PARK,27.5,4.0,27.5,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,MADISON PARK,20.78,4.0,20.78,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,MADRONA/LESCHI,92.31,3.0,92.31,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,MAGNOLIA,92.56,5.0,92.56,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,MID BEACON HILL,56.64,3.0,56.64,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,MILLER PARK,44.72,3.0,44.72,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,MONTLAKE/PORTAGE BAY,40.78,3.0,40.78,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,MORGAN,55.19,3.0,55.19,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,MOUNT BAKER,105.58,5.0,105.58,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,NEW HOLLY,40.67,3.0,40.67,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,NORTH ADMIRAL,62.03,3.0,62.03,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,NORTH BEACON HILL,127.08,3.0,127.08,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,NORTH DELRIDGE,46.97,4.0,25.58,45.54,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,NORTHGATE,311.69,4.0,311.69,0.0,True,False,ok
+exp4,ollama,qwen2.5:1.5b,True,PHINNEY RIDGE,42.0,4.0,42.0,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,PIGEON POINT,7.69,5.0,7.69,0.06,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,PIONEER SQUARE,77.78,,,,False,False,missing
+exp4,ollama,qwen2.5:1.5b,True,QUEEN ANNE,335.83,5.0,335.83,0.0,True,True,ok
+exp4,ollama,qwen2.5:1.5b,True,RAINIER BEACH,68.39,4.0,68.39,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,RAINIER VIEW,37.44,4.0,37.44,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,ROOSEVELT/RAVENNA,245.14,4.0,245.14,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,ROXHILL/WESTWOOD/ARBOR HEIGHTS,103.69,4.0,103.69,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,SANDPOINT,142.39,4.0,142.39,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,SLU/CASCADE,272.31,5.0,272.31,0.0,True,True,ok
+exp4,ollama,qwen2.5:1.5b,True,SODO,129.33,5.0,129.33,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,SOUTH BEACON HILL,20.89,4.0,20.89,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,SOUTH DELRIDGE,25.58,4.0,25.58,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,SOUTH PARK,39.92,4.0,39.92,0.01,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,UNIVERSITY,259.67,4.0,259.67,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,WALLINGFORD,106.58,5.0,106.58,0.0,False,False,ok
+exp4,ollama,qwen2.5:1.5b,True,PIEONEER SQUARE,,,,,,,invented

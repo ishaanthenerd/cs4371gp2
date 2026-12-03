@@ -1,0 +1,41 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d258824",
+    "chk_in": "2027-07-10",
+    "chk_out": "2027-07-13",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-02T19:02:00.043588+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-07-10",
+      "chk_out": "2027-07-13",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 320,
+          "tax": null
+        },
+        {
+          "code": "MyHotelShopWIHP",
+          "name": "Hotel Website",
+          "rate": 444,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 302,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796238116372
+  }
+}
