@@ -1,0 +1,47 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d13998848",
+    "chk_in": "2027-01-09",
+    "chk_out": "2027-01-11",
+    "currency": "USD",
+    "adults": 1,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-04T04:15:23.592057+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-01-09",
+      "chk_out": "2027-01-11",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 176,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 172,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 142,
+          "tax": null
+        },
+        {
+          "code": "HiltonImages",
+          "name": "Curio",
+          "rate": 176,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796357719915
+  }
+}

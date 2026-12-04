@@ -1,0 +1,59 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d1101223",
+    "chk_in": "2026-12-10",
+    "chk_out": "2026-12-12",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-03T17:20:28.669031+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2026-12-10",
+      "chk_out": "2026-12-12",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 103,
+          "tax": null
+        },
+        {
+          "code": "MyHotelShopWIHP",
+          "name": "Hotel Website",
+          "rate": 107,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 85,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 95,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 149,
+          "tax": null
+        },
+        {
+          "code": "Klook",
+          "name": "KLOOK",
+          "rate": 123,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796318428255
+  }
+}

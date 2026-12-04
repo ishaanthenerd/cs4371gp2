@@ -1,0 +1,6 @@
+{
+  "text": "The five neighborhoods with the fewest reported incidents are:\n\n- Commercial Harbor Island (monthly\u202favg\u202f4.0)  \n- Commercial Duwamish (monthly\u202favg\u202f6.33)  \n- Pigeon Point (monthly\u202favg\u202f8.33)  \n- Eastlake\u202f\u2013\u202fEast (monthly\u202favg\u202f14.0)  \n- Madison\u202fPark (monthly\u202favg\u202f18.67)\n\nWithin your budget of\u202f$300\u202fper night, the data contain no hotels in any of those neighborhoods.  \n\nThe cheapest hotel that does meet the budget is **Staypineapple, University\u202fInn, University District** at a nightly price of\u202f$166\u202f( price source\u202fcached, retrieved\u202f2026\u201112\u201103\u202f00:11\u202fUTC).  \n\nSo, among the five lowest\u2011incident neighborhoods, none have affordable hotels available for your stay.",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "retrieved_at": "2026-12-04T03:58:14.434509+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"in_scope\":true,\"intents\":[\"hotel_search\"],\"city\":\"Seattle\",\"check_in\":\"2027-03-01\",\"nights\":2,\"guests\":1,\"max_price_per_night\":200,\"month\":3,\"preferences\":[\"parks\"],\"hotel_name\":null,\"unclear_fields\":[]}",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "retrieved_at": "2026-12-04T03:55:24.515785+00:00"
+}

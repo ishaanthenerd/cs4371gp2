@@ -1,0 +1,47 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d72572",
+    "chk_in": "2027-03-10",
+    "chk_out": "2027-03-13",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-03T16:20:31.509738+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-03-10",
+      "chk_out": "2027-03-13",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 153,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 144,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 153,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 153,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796314825752
+  }
+}

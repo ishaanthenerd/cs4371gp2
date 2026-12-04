@@ -1,0 +1,53 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d12970371",
+    "chk_in": "2027-06-07",
+    "chk_out": "2027-06-09",
+    "currency": "USD",
+    "adults": 4,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-04T04:04:34.753118+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-06-07",
+      "chk_out": "2027-06-09",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "Marriott1",
+          "name": "Residence Inn",
+          "rate": 416,
+          "tax": null
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 416,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 326,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 377,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 422,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796357072224
+  }
+}

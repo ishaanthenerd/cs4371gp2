@@ -1,0 +1,13 @@
+{
+  "url": "https://data.xotelo.com/api/rates",
+  "parameters": {
+    "hotel_key": "g60878-d13142954",
+    "chk_in": "2027-03-01",
+    "chk_out": "2027-03-03",
+    "currency": "USD",
+    "adults": 1,
+    "rooms": 1
+  },
+  "error": "HTTPSConnectionPool(host='data.xotelo.com', port=443): Max retries exceeded with url: /api/rates?hotel_key=g60878-d13142954&chk_in=2027-03-01&chk_out=2027-03-03&currency=USD&adults=1&rooms=1 (Caused by NewConnectionError(\"HTTPSConnection(host='data.xotelo.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+  "retrieved_at": "2026-12-04T03:56:09.944709+00:00"
+}

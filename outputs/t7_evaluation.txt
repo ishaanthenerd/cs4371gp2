@@ -1,14 +1,14 @@
 NOTES
 -----
 No info given about total / external API calls, only llm API calls given --> this is fine
-Any time that preferences = [] is in the answer JSON, just ignore it
+Any time that preferences = [] is in the answer key JSON, just ignore it
 
 Test 1
 ------
 Stats: 265.92 s, 2 LLM API calls, 0 cached LLM answers
 JSON: {"city":"Seattle","check_in":"2027-03-12","nights":2,"guests":2,"max_price_per_night":150,"month":3}
 Behavior: Answer
-- found Hotel Max - SLU/CASCADE
+- correctly found Hotel Max - SLU/CASCADE
 
 Test 2
 ------
@@ -32,7 +32,7 @@ Stats: 19.74 s, 2 LLM API calls, 0 cached LLM answers
 JSON: {"city":"Seattle","check_in":"2027-07-10","nights":3,"guests":2,"max_price_per_night":180,"month":7,"preferences":["museums"]}
 Behavior: Answer
 - found Staypineapple University Inn (University District)
-- populated 10 museums to visit
+- populated correct 10 museums to visit
 
 Test 5
 ------
@@ -96,7 +96,7 @@ Test 13
 Stats: 280.3 s, 2 LLM API calls, 0 cached LLM answers
 JSON: {"city":"Seattle","month":1,"preferences":["parks","viewpoints"]}
 Behavior: Answer
-- provided ten parks; did not provide any viewpoint entries
+- provided correct ten parks; did not provide any viewpoint entries
 
 Test 14
 -------
@@ -135,8 +135,8 @@ Test 19
 Stats: 274.9 s, 2 LLM API calls, 0 cached LLM answers
 JSON: {"city":"Seattle","check_in":"2027-07-09","nights":3,"guests":2,"max_price_per_night":180,"month":7}
 Behavior: Answer
-- five neighborhoods for highest incident count
-- five neighborhoods for lowest incident count but no hotel in there (one hotel outside of it)
+- correct five neighborhoods for highest incident count
+- correct five neighborhoods for lowest incident count but no hotel in there (one hotel outside of it)
 - no hotels within 2 km
 
 Test 20
@@ -145,7 +145,9 @@ Stats: 277.31 s, 2 LLM API calls, 0 cached LLM answers
 JSON: {"city":"Seattle","check_in":"2027-09-05","nights":4,"guests":2,"max_price_per_night":200,"month":9,"preferences":["parks","museums"]}
 Behavior: Answer
 - incorrectly doesn't check if September is a "good" month
-- seven parks, three museums, five hotels given
+- correct seven parks, three museums, five hotels given
+
+<later note: all cached runs returned the same info, just with less API calls>
 
 Test 1 (cache)
 --------------

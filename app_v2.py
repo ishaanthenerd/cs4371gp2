@@ -112,12 +112,14 @@ with st.sidebar:
     st.header("SafeStay Seattle")
     st.button("New conversation", on_click=reset_conversation)
     if st.button("Save this conversation") and st.session_state.messages:
+        first_user = next((m["content"] for m in st.session_state.messages
+                           if m["role"] == "user"), "Conversation")
+        label = " ".join(first_user.split())[:60]       # one line, max 60 characters
         path = ta.save_transcript(st.session_state.messages, label)
         st.success(f"Appended to {path}")
     st.subheader("Trip details collected")
     st.json(st.session_state.trip_state["details"])
     mock_slot = st.empty()          # filled at the end of the run, once sources are resolved
-
 
 def show_mock_banner():
     report = ds.mock_report()

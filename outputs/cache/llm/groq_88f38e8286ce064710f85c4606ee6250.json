@@ -1,0 +1,6 @@
+{
+  "text": "The neighborhoods with the highest\u202freported incidents\u202fin Seattle for January (monthly\u202faverage\u202fvalues) are:\n\n- Downtown Commercial \u2013\u202f362.0\u202fincidents  \n- Capitol Hill \u2013\u202f353.67\u202fincidents  \n- Queen Anne \u2013\u202f341.67\u202fincidents  \n- Northgate \u2013\u202f333.0\u202fincidents  \n- University \u2013\u202f269.67\u202fincidents  \n\nThese figures come directly from the\u202fmost_reported_incidents\u202fdataset.",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "retrieved_at": "2026-12-03T17:24:39.801522+00:00"
+}
