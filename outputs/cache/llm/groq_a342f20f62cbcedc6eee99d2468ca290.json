@@ -1,0 +1,6 @@
+{
+  "text": "June has the highest score (73.13) in the\u202fbest_months_top3\u202flist, and the scoring note says a higher score reflects fewer reported incidents. So, according to the data, June is the month with the lowest number of reported incidents.",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "retrieved_at": "2026-12-04T04:09:52.763998+00:00"
+}

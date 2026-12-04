@@ -1,0 +1,35 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d112412",
+    "chk_in": "2027-01-09",
+    "chk_out": "2027-01-11",
+    "currency": "USD",
+    "adults": 1,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-04T04:16:02.889165+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-01-09",
+      "chk_out": "2027-01-11",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 164,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 164,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796357759645
+  }
+}

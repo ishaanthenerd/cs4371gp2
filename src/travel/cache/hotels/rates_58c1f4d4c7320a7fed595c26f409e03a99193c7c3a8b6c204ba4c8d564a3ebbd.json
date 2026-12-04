@@ -1,0 +1,35 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d100507",
+    "chk_in": "2026-12-10",
+    "chk_out": "2026-12-12",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-03T17:20:06.838746+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2026-12-10",
+      "chk_out": "2026-12-12",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "TravelClickCPA",
+          "name": "Official Hotel",
+          "rate": 269,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 253,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796318406754
+  }
+}

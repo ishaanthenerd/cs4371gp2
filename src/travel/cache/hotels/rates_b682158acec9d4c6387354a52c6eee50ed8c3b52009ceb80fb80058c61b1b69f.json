@@ -1,0 +1,53 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d24053104",
+    "chk_in": "2027-01-09",
+    "chk_out": "2027-01-11",
+    "currency": "USD",
+    "adults": 1,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-04T04:15:28.316936+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-01-09",
+      "chk_out": "2027-01-11",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 93,
+          "tax": null
+        },
+        {
+          "code": "Marriott1",
+          "name": "CitizenM",
+          "rate": 93,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 98,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 98,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 93,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796357725039
+  }
+}

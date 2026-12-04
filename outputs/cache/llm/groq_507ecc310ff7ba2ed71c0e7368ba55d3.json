@@ -1,0 +1,6 @@
+{
+  "text": "June is the most favorable month for fewer reported incidents in Seattle, with the highest score of\u202f73.13 (rank\u202f1). The next best options are August (score\u202f60.41, rank\u202f2) and July (score\u202f60.0, rank\u202f3). The scoring reflects closeness to\u202f70\u202f\u00b0F and lower incident counts, not an absolute safety rating.",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "retrieved_at": "2026-12-04T04:08:44.016644+00:00"
+}

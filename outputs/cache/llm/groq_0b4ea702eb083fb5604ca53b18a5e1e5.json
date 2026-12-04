@@ -1,0 +1,6 @@
+{
+  "text": "{\"in_scope\":true,\"intents\":[\"neighborhoods\"],\"city\":\"Seattle\",\"check_in\":null,\"nights\":null,\"guests\":null,\"max_price_per_night\":200,\"month\":3,\"preferences\":[\"parks\"],\"hotel_name\":null,\"unclear_fields\":[]}",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "retrieved_at": "2026-12-04T03:53:12.756240+00:00"
+}

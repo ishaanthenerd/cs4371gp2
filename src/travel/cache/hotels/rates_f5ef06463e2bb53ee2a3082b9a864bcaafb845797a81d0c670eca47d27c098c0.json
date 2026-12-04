@@ -1,0 +1,47 @@
+{
+  "endpoint": "rates",
+  "parameters": {
+    "hotel_key": "g60878-d252350",
+    "chk_in": "2027-03-10",
+    "chk_out": "2027-03-13",
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1
+  },
+  "retrieved_at": "2026-12-03T16:21:57.398724+00:00",
+  "response": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-03-10",
+      "chk_out": "2027-03-13",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "WIHP",
+          "name": "Staypineapple.com",
+          "rate": 192,
+          "tax": null
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 183,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 135,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 183,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796314914883
+  }
+}

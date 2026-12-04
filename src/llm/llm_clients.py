@@ -14,9 +14,11 @@ Public API (other modules import these):
 Environment variables:
     GROQ_API_KEY     required for provider="groq"
     GROQ_MODEL       default "openai/gpt-oss-120b"
+    GEMINI_API_KEY   required for provider="gemini" (free key from Google AI Studio)
+    GEMINI_MODEL     default "gemini-2.5-flash" (check AI Studio for current Flash names)
     OLLAMA_URL       default "http://localhost:11434"
     OLLAMA_MODEL     default "qwen2.5:1.5b"
-    LLM_CACHE_DIR    default "cache/llm"
+    LLM_CACHE_DIR    default "<repo>/outputs/cache/llm" (i.e. ../../outputs/cache/llm from this file)
 """
 import hashlib
 import json
@@ -34,15 +36,16 @@ try:  # optional: load .env if python-dotenv is installed
 except ImportError:
     pass
 
-# Shared outputs folder: <this file>/../../outputs (e.g. src/llm/ -> <repo>/outputs)
+# Default: <this file>/../../outputs/cache/llm (same outputs folder as the other tasks),
+# independent of the directory you run from. Override with LLM_CACHE_DIR.
 OUTPUTS_DIR = (Path(__file__).resolve().parent / "../../outputs").resolve()
-CACHE_DIR = Path(os.getenv("LLM_CACHE_DIR", "../../cache/llm"))
+CACHE_DIR = Path(os.getenv("LLM_CACHE_DIR", OUTPUTS_DIR / "cache" / "llm"))
 
 # Minimum seconds between calls to the same provider (assignment: >= 1 s;
 # Groq's free tier is ~30 requests/min, so 2.5 s keeps us safely under it).
-MIN_INTERVAL = {"groq": 2.5, "ollama": 1.0}
+MIN_INTERVAL = {"groq": 2.5, "ollama": 1.0, "gemini": 6.0}  # Gemini free tier ~10 req/min
 
-STATS = {"api_calls": 0, "cache_hits": 0}
+STATS = {"api_calls": 0, "cache_hits": 0, "llm_seconds": 0.0, "throttle_seconds": 0.0}
 _last_call: dict = {}
 
 
@@ -63,6 +66,18 @@ def _config(provider: str, model: str | None) -> dict:
             # gpt-oss is a reasoning model: reasoning tokens count toward this cap
             "token_param": {"max_completion_tokens": 8000},
         }
+    if provider == "gemini":
+        key = os.getenv("GEMINI_API_KEY")
+        if not key:
+            raise LLMError("GEMINI_API_KEY is not set")
+        return {
+            # Google's OpenAI-compatible endpoint: same request format as Groq/Ollama
+            "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+            "model": model or os.getenv("GEMINI_MODEL", "gemini-2.5-flash"),
+            "headers": {"Authorization": f"Bearer {key}"},
+            "timeout": 120,
+            "token_param": {"max_tokens": 8000},  # thinking tokens count toward this
+        }
     if provider == "ollama":
         base = os.getenv("OLLAMA_URL", "http://localhost:11434").rstrip("/")
         return {
@@ -72,7 +87,7 @@ def _config(provider: str, model: str | None) -> dict:
             "timeout": 600,  # first call loads the model into memory
             "token_param": {"max_tokens": 4000},
         }
-    raise LLMError(f"Unknown provider: {provider!r} (use 'groq' or 'ollama')")
+    raise LLMError(f"Unknown provider: {provider!r} (use 'groq', 'gemini' or 'ollama')")
 
 
 def _cache_path(key_material: dict) -> Path:
@@ -85,6 +100,7 @@ def _cache_path(key_material: dict) -> Path:
 def _throttle(provider: str) -> None:
     wait = MIN_INTERVAL.get(provider, 1.0) - (time.time() - _last_call.get(provider, 0))
     if wait > 0:
+        STATS["throttle_seconds"] += wait
         time.sleep(wait)
     _last_call[provider] = time.time()
 
@@ -98,6 +114,7 @@ def call_llm_meta(
     json_mode: bool = False,
     use_cache: bool = True,
     max_attempts: int = 4,
+    reasoning_effort: str | None = None,
 ) -> dict:
     """Return {"text", "provider", "model", "retrieved_at", "from_cache"}."""
     cfg = _config(provider, model)
@@ -109,6 +126,8 @@ def call_llm_meta(
         "temperature": temperature,
         "json_mode": json_mode,
     }
+    if reasoning_effort:                  # part of the key: different effort, different answer
+        key_material["reasoning_effort"] = reasoning_effort
     path = _cache_path(key_material)
 
     if use_cache and path.exists():
@@ -127,16 +146,21 @@ def call_llm_meta(
     }
     if json_mode:
         body["response_format"] = {"type": "json_object"}
+    if reasoning_effort and provider == "groq":     # gpt-oss: "low" | "medium" | "high"
+        body["reasoning_effort"] = reasoning_effort
 
     last_err = "unknown error"
     for attempt in range(max_attempts):
         _throttle(provider)
+        t_http = time.perf_counter()
         try:
             STATS["api_calls"] += 1
             resp = requests.post(
                 cfg["url"], headers=cfg["headers"], json=body, timeout=cfg["timeout"]
             )
+            STATS["llm_seconds"] += time.perf_counter() - t_http
         except requests.RequestException as exc:
+            STATS["llm_seconds"] += time.perf_counter() - t_http
             last_err = f"network error: {exc}"
             if provider == "ollama":
                 raise LLMError(
@@ -161,6 +185,9 @@ def call_llm_meta(
         if resp.status_code == 400 and "response_format" in body:
             # model/server doesn't support JSON mode: retry as plain text
             body.pop("response_format")
+            continue
+        if resp.status_code == 400 and "reasoning_effort" in body:
+            body.pop("reasoning_effort")      # not supported by this model: retry without it
             continue
         if resp.status_code == 429 or resp.status_code >= 500:
             retry_after = resp.headers.get("retry-after")

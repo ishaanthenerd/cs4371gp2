@@ -1,0 +1,6 @@
+{
+  "text": "Seattle in March offers several neighborhoods with hotels at or below your $200 nightly budget.\n\n- **Downtown Commercial** \u2013 13 hotels within budget; median nightly price\u202f177.0. 32 attractions nearby. Check\u2011in\u202f2027\u201103\u201110, check\u2011out\u202f2027\u201103\u201113. Prices are cached, retrieved\u202f2026\u201112\u201103\u202f16:18\u202fUTC.  \n- **SLU/Cascade** \u2013 13 hotels within budget; median nightly price\u202f178.0. 28 attractions nearby. Same dates and price source as above.  \n- **Queen Anne** \u2013 4 hotels within budget; median nightly price\u202f152.5. 40 attractions nearby.  \n- **University District** \u2013 2 hotels within budget; median nightly price\u202f125.0. 25 attractions nearby.  \n- **Pioneer Square** \u2013 2 hotels within budget; median nightly price\u202f186.0. 15 attractions nearby.  \n\nAll listed neighborhoods report incidents in proportion to visitor volume; the data does not show specific incident counts. While the dataset does not tag parks directly, neighborhoods with higher attraction counts often include public green spaces. Choose a neighborhood that matches your interest in parks and stay dates, and you\u2019ll have hotel options within your $200 limit.",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "retrieved_at": "2026-12-04T03:53:32.226590+00:00"
+}

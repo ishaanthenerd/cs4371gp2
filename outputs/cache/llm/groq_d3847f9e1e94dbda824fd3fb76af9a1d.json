@@ -1,0 +1,6 @@
+{
+  "text": "Here are the Seattle hotels that fit your $200\u2011per\u2011night budget for a March\u202f1\u20113 stay:\n\n- Hotel\u202fMax (SLU/CASCADE) \u2013 $101\u202f/night, $202 total. Cheapest\u2011site: Agoda.com.  \n- Crowne Plaza Seattle\u2011downtown By IHG (DOWNTOWN\u202fCOMMERCIAL) \u2013 $112\u202f/night, $224 total. Cheapest\u2011site: Agoda.com.  \n- The Paramount Hotel (DOWNTOWN\u202fCOMMERCIAL) \u2013 $113\u202f/night, $226 total. Cheapest\u2011site: Official Hotel.  \n- Mediterranean\u202fInn (QUEEN\u202fANNE) \u2013 $118\u202f/night, $236 total. Cheapest\u2011site: Vio.com.  \n- Mayflower\u202fPark\u202fHotel (DOWNTOWN\u202fCOMMERCIAL) \u2013 $146\u202f/night, $292 total. Cheapest\u2011site: Trip.com.\n\nAll nightly rates are **live** prices retrieved on\u202f2026\u201112\u201104 at\u202f03:55\u202fUTC.  \n\nThe data does not indicate any of these hotels are located in a park\u2011focused neighborhood, so none directly match the \u201cparks\u201d preference. Let me know if you\u2019d like more details or alternatives.",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "retrieved_at": "2026-12-04T03:56:18.629071+00:00"
+}

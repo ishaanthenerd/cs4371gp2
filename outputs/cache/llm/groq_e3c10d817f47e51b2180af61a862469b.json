@@ -1,0 +1,6 @@
+{
+  "text": "{\"in_scope\":true,\"intents\":[\"compare_sites\"],\"city\":null,\"check_in\":\"2026-12-10\",\"nights\":2,\"guests\":2,\"max_price_per_night\":400,\"month\":12,\"preferences\":[],\"hotel_name\":null,\"unclear_fields\":[]}",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "retrieved_at": "2026-12-03T17:20:02.407688+00:00"
+}
